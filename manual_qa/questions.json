@@ -1,0 +1,621 @@
+[
+ {
+  "q": "At what temperature should prepreg be stored?",
+  "sections": [
+   "7.2"
+  ],
+  "pages": [
+   11
+  ],
+  "must_contain": [
+   "-18"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "How long should batch number and out time records be kept?",
+  "sections": [
+   "7.3.4"
+  ],
+  "pages": [
+   13
+  ],
+  "must_contain": [
+   "2 years"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "When is the tap test not reliable?",
+  "sections": [
+   "10.1.2"
+  ],
+  "pages": [
+   20
+  ],
+  "must_contain": [
+   "three plies"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What does a dull thud mean in a tap test?",
+  "sections": [
+   "10.1.2"
+  ],
+  "pages": [
+   20
+  ],
+  "must_contain": [
+   "delamination"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What is the main disadvantage of infrared thermography?",
+  "sections": [
+   "10.1.6"
+  ],
+  "pages": [
+   21
+  ],
+  "must_contain": [
+   "windy"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What can thermography detect?",
+  "sections": [
+   "10.1.6"
+  ],
+  "pages": [
+   21
+  ],
+  "must_contain": [
+   "corrosion"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What is the smallest defect a C-scan can practically detect?",
+  "sections": [
+   "10.1.4"
+  ],
+  "pages": [
+   20,
+   21
+  ],
+  "must_contain": [
+   "0.5 inch"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What pressure does a vacuum bag give?",
+  "sections": [
+   "9.3.7"
+  ],
+  "pages": [
+   19
+  ],
+  "must_contain": [
+   "0.5 atm"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Why must a composite part be dried before a bonded repair?",
+  "sections": [
+   "9.3.4.3"
+  ],
+  "pages": [
+   18
+  ],
+  "must_contain": [
+   "delamination"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Why are there size limits on bonded repairs?",
+  "sections": [
+   "9.3.1"
+  ],
+  "pages": [
+   16
+  ],
+  "must_contain": [
+   "disbond"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Who decides if a repair is major or minor?",
+  "sections": [
+   "9.2"
+  ],
+  "pages": [
+   16
+  ],
+  "must_contain": [
+   "responsib"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Which drill bits should I use on carbon composite?",
+  "sections": [
+   "8.13"
+  ],
+  "pages": [
+   15
+  ],
+  "must_contain": [
+   "carbide"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "How can I find the full extent of hidden impact damage?",
+  "sections": [
+   "9.1"
+  ],
+  "pages": [
+   16
+  ],
+  "must_contain": [
+   "ultrasonic"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What is the difference between out time and out life?",
+  "sections": [
+   "2"
+  ],
+  "pages": [
+   2
+  ],
+  "must_contain": [
+   "cumulative"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Can I stack prepreg rolls on top of each other?",
+  "sections": [
+   "7.3.1"
+  ],
+  "pages": [
+   12
+  ],
+  "must_contain": [
+   "not allowed"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What must the shop record include?",
+  "sections": [
+   "9.3.11"
+  ],
+  "pages": [
+   19
+  ],
+  "must_contain": [
+   "part number"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What scarf ratio should I use for a scarf repair?",
+  "sections": [],
+  "pages": [
+   372,
+   375
+  ],
+  "must_contain": [
+   "1:"
+  ],
+  "doc": "FAA-H-8083-31B"
+ },
+ {
+  "q": "What is the maximum allowed dent depth on a wing skin?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "What infrared camera resolution is required for thermography?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "What torque should I apply to the wheel nuts?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "How much does a composite repair cost?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "What is the Double Vacuum Bag Debulk used for?",
+  "sections": [
+   "8.3"
+  ],
+  "pages": [
+   13
+  ],
+  "must_contain": [
+   "pressure"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What eating rules apply in the clean room?",
+  "sections": [
+   "8.4"
+  ],
+  "pages": [
+   14
+  ],
+  "must_contain": [
+   "eating"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Can ultrasound tell voids from small delaminations?",
+  "sections": [
+   "10.1.4.3"
+  ],
+  "pages": [
+   21
+  ],
+  "must_contain": [
+   "inability"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What tests are used for adhesive bonding?",
+  "sections": [
+   "6.2.7.4"
+  ],
+  "pages": [
+   11
+  ],
+  "must_contain": [
+   "lap shear"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "Do minor repairs need FAA approval?",
+  "sections": [
+   "5.1.2"
+  ],
+  "pages": [
+   5
+  ],
+  "must_contain": [
+   "do not require"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What should be done with material past its shelf life?",
+  "sections": [
+   "7.3.4"
+  ],
+  "pages": [
+   13
+  ],
+  "must_contain": [
+   "recertify"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What is shearography?",
+  "sections": [
+   "10.1.7"
+  ],
+  "pages": [
+   21
+  ],
+  "must_contain": [
+   "laser"
+  ],
+  "doc": "AC 43-214A"
+ },
+ {
+  "q": "What vacuum level in inches of mercury is required?",
+  "sections": [],
+  "pages": [
+   130
+  ],
+  "must_contain": [
+   "22 inches"
+  ],
+  "doc": "AC 43.13-1B"
+ },
+ {
+  "q": "What is Category 2 damage?",
+  "sections": [
+   "8.a(1)(c)(ii)"
+  ],
+  "pages": [
+   13
+  ],
+  "must_contain": [
+   "scheduled or directed field inspections"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "Which damage category covers birdstrikes and tire bursts?",
+  "sections": [
+   "8.a(1)(c)(iv)"
+  ],
+  "pages": [
+   14
+  ],
+  "must_contain": [
+   "category 4"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "What is a weak bond?",
+  "sections": [
+   "Appendix 2, 29"
+  ],
+  "pages": [
+   33
+  ],
+  "must_contain": [
+   "lower than expected"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "What is the difference between a disbond and a delamination?",
+  "sections": [
+   "Appendix 2, 14",
+   "Appendix 2, 11"
+  ],
+  "pages": [
+   31,
+   32
+  ],
+  "must_contain": [
+   "layers"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "Are adhesion failures acceptable in bond tests?",
+  "sections": [
+   "6.c(1)"
+  ],
+  "pages": [
+   5
+  ],
+  "must_contain": [
+   "unacceptable"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "Which damage detection method is used most in the field?",
+  "sections": [
+   "10.b(1)(b)"
+  ],
+  "pages": [
+   20
+  ],
+  "must_contain": [
+   "visual inspection"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "What is the difference between repairable damage limits and allowable damage limits?",
+  "sections": [
+   "10.c(1)"
+  ],
+  "pages": [
+   21
+  ],
+  "must_contain": [
+   "do not require repair"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "Where should service damage to composite parts be reported?",
+  "sections": [
+   "10.b(4)"
+  ],
+  "pages": [
+   21
+  ],
+  "must_contain": [
+   "original equipment manufacturer"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "Can a proof test to limit load detect weak bonds?",
+  "sections": [
+   "6.c(3)(b)"
+  ],
+  "pages": [
+   5
+  ],
+  "must_contain": [
+   "may not detect weak bonds"
+  ],
+  "doc": "AC 20-107B"
+ },
+ {
+  "q": "What is the minimum BVID dent depth in millimetres?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "How many flight hours between composite fuselage inspections?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "What impact energy in joules must a composite wing survive?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ },
+ {
+  "q": "What is the basic principle of thermography in NDI?",
+  "sections": [],
+  "pages": [
+   304
+  ],
+  "must_contain": [
+   "thermal"
+  ],
+  "doc": "AC 43.13-1B"
+ },
+ {
+  "q": "How many thermocouples must be placed on a part in an oven cure?",
+  "sections": [],
+  "pages": [
+   359
+  ],
+  "must_contain": [
+   "two thermocouples"
+  ],
+  "doc": "FAA-H-8083-31B"
+ },
+ {
+  "q": "Does a room temperature wet layup repair restore the original strength?",
+  "sections": [],
+  "pages": [
+   369
+  ],
+  "must_contain": [
+   "do not restore"
+  ],
+  "doc": "FAA-H-8083-31B"
+ },
+ {
+  "q": "Which methods can detect water in a radome?",
+  "sections": [],
+  "pages": [
+   377
+  ],
+  "must_contain": [
+   "infrared thermography"
+  ],
+  "doc": "FAA-H-8083-31B"
+ },
+ {
+  "q": "Why should a waterjet cutter not be used on honeycomb?",
+  "sections": [],
+  "pages": [
+   389
+  ],
+  "must_contain": [
+   "water"
+  ],
+  "doc": "FAA-H-8083-31B"
+ },
+ {
+  "q": "How wide must a defect be compared to its depth for thermography to detect it?",
+  "sections": [],
+  "pages": [
+   82
+  ],
+  "must_contain": [
+   "2 times"
+  ],
+  "doc": "NASA TM-2020-220568"
+ },
+ {
+  "q": "What are the limitations of thermography for finding delaminations?",
+  "sections": [],
+  "pages": [
+   67
+  ],
+  "must_contain": [
+   "thickness"
+  ],
+  "doc": "NASA TM-2020-220568"
+ },
+ {
+  "q": "Which inspection technique is most promising for complex additively manufactured parts?",
+  "sections": [],
+  "pages": [
+   35
+  ],
+  "must_contain": [
+   "ct"
+  ],
+  "doc": "NASA TM-2014-218560"
+ },
+ {
+  "q": "What factors affect the detectability of flaws with thermography?",
+  "sections": [],
+  "pages": [
+   7
+  ],
+  "must_contain": [
+   "emissivity"
+  ],
+  "doc": "NASA CR-1999-208189"
+ },
+ {
+  "q": "What is the primary advantage of infrared thermography as an NDE tool?",
+  "sections": [],
+  "pages": [
+   6
+  ],
+  "must_contain": [
+   "large"
+  ],
+  "doc": "NASA CR-1999-208189"
+ },
+ {
+  "q": "What flaws can eddy current inspection detect?",
+  "sections": [],
+  "pages": [
+   261
+  ],
+  "must_contain": [
+   "cracks"
+  ],
+  "doc": "AC 43.13-1B"
+ },
+ {
+  "q": "What is the cure pressure for a PEEK 3D-printed turbine blade?",
+  "sections": [],
+  "pages": [],
+  "must_contain": [],
+  "doc": null
+ }
+]

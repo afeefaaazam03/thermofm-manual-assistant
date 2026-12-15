@@ -1,0 +1,13 @@
+# Upload only the project. Everything else in this folder stays private.
+/*
+!/.gitignore
+!/README.md
+!/manual_qa/
+!/colab/
+!/AC20-107B.pdf
+!/AC_43-214A.pdf
+!/FAA_AC_43.13-1B_full.pdf
+!/NASA-CR-1999-208189_thermography_composites.pdf
+!/NASA-TM-2014-218560_NDE_additive_manufacturing.pdf
+!/NASA-TM-2020-220568_NDE_handbook_composites.pdf
+__pycache__/

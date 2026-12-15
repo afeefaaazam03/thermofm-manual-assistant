@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Manual assistant</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:#17242c;background:#f3f5f5;display:grid;grid-template-columns:minmax(340px,5fr) 6fr;height:100vh}
+main{padding:28px 32px;overflow:auto}h1{font-size:22px;margin:0}h2{font-size:17px;margin:22px 0 6px}.sub{margin:4px 0 20px;padding:0;list-style:none;color:#52636d}
+form{display:flex;gap:8px}input[type=text]{flex:1;min-width:0;font:inherit;padding:10px 12px;border:1px solid #93a3ab;border-radius:6px;background:#fff}
+button,.pick{font:inherit;cursor:pointer;border-radius:6px;border:1px solid #0b5563;background:#0b5563;color:#fff;padding:10px 18px}button:disabled{opacity:.55;cursor:default}
+.pick{display:block;margin-top:10px;background:#fff;color:#0b5563;border-style:dashed;text-align:center}.pick.over{background:#e3eef0}.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within{outline:3px solid #e09a2b;outline-offset:2px}
+fieldset{border:0;margin:18px 0 0;padding:0}legend{padding:0;margin-bottom:4px}fieldset label{margin-right:20px}fieldset input{width:17px;height:17px;vertical-align:-3px}.box.thin{border-width:1px;outline-width:1px}.box.thin>*{position:absolute;left:100%;bottom:100%;top:auto;right:auto;font-size:10px;line-height:1.2;padding:0 2px;min-width:0;width:auto;height:auto}
+.busy .pick{opacity:.55;pointer-events:none}
+.try{margin:12px 0 0;padding:0;list-style:none}.try button{background:none;color:#0b5563;border:0;padding:3px 0;text-align:left;text-decoration:underline}
+:focus-visible{outline:3px solid #e09a2b;outline-offset:2px}#seen,#out{margin-top:20px}
+.shot{position:relative;display:inline-block;max-width:100%}.shot img{display:block;max-width:100%;max-height:300px;border-radius:4px}
+.box{position:absolute;border:3px solid #fff;outline:2px solid #c2261b;pointer-events:none}.box b{position:absolute;left:0;top:0;background:#c2261b;color:#fff;font-size:13px;line-height:1;padding:3px 5px}
+.sign{display:flex;gap:9px;margin:10px 0;align-items:flex-start}.sign input{width:18px;height:18px;margin:3px 0 0;flex:none}
+.point{border-top:1px solid #cbd4d8;padding:14px 0}.point p{margin:0 0 6px}.point .plain{margin:0 0 8px;color:#52636d;font-size:14.5px}
+.cite{padding:3px 10px;font-size:14px;background:#fff;color:#0b5563;text-align:left}.note{color:#52636d;font-size:14px}
+iframe{width:100%;height:100%;border:0;border-left:1px solid #cbd4d8;background:#fff}
+@media(max-width:800px){body{display:block;height:auto}main{padding:20px 16px}iframe{height:80vh}}
+</style>
+<main><h1>Manual assistant</h1><ul class="sub" id="docs"></ul>
+<form id="f"><input type="text" id="q" aria-label="Your question" placeholder="Ask about the manuals" maxlength="500"><button id="go">Ask</button></form>
+<fieldset id="kind"><legend>Or check a picture. What kind is it?</legend><label><input type="radio" name="kind" value="heat" checked> Heat map</label><label><input type="radio" name="kind" value="photo"> Photo</label></fieldset>
+<label class="pick" id="pick"><input type="file" id="file" accept="image/*,.tif,.tiff">Choose the picture, drop it here, or paste it</label>
+<ul class="try" id="try"><li><button>When is the tap test not reliable?</button><li><button>What is Category 2 damage?</button></ul>
+<div id="seen" aria-live="polite"></div><div id="out" aria-live="polite"></div></main>
+<iframe id="pdf" title="Manual"></iframe>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+let busy=false,url
+function show(doc,p,quote,end){const n=$('pdf').cloneNode();n.src='/manual/'+encodeURIComponent(doc)+'.pdf?p='+p+(quote?'&end='+end+'&quote='+encodeURIComponent(quote):'')+'#page='+p+'&navpanes=0&view=FitH';$('pdf').replaceWith(n)}
+function cite(c){const b=el('button','cite',c.doc+(c.section?', section '+c.section:'')+', page '+c.label+(c.page_end!=c.page?' to '+c.label_end:'')+(c.label!=c.page?' (PDF page '+c.page+')':''));b.onclick=()=>{show(c.doc,c.page,c.quote,c.page_end);if(innerWidth<=800)$('pdf').scrollIntoView()};return b}
+fetch('/docs').then(r=>r.json()).then(d=>{for(const n in d)$('docs').append(el('li','',n+': '+d[n]));show(Object.keys(d)[0],1)})
+// Run one slow request, with a running clock in `box`. Returns the reply, or null after showing the error.
+async function wait(box,label,path,opts){busy=true;document.body.classList.add('busy');$('go').disabled=true;const t=Date.now(),w=el('p','note'),tick=()=>w.textContent=label+' '+Math.round((Date.now()-t)/1000)+' s';
+ box.replaceChildren(w);tick();const h=setInterval(tick,1000);let a
+ try{a=await(await fetch(path,{method:'POST',...opts})).json()}catch{a={error:'Could not reach the assistant. Check that its window is still open.'}}
+ clearInterval(h);busy=false;document.body.classList.remove('busy');$('go').disabled=false;box.replaceChildren();if(a.error){box.append(el('p','',a.error));return null}return a}
+const json=o=>({headers:{'Content-Type':'application/json'},body:JSON.stringify(o)})
+function answer(a){const o=$('out');if(!a)return
+ if(a.found){for(const p of a.points){const d=el('div','point');d.append(el('p','','“'+p.quote+'”'));if(p.text)d.append(el('p','plain','In plain words (AI): '+p.text));d.append(cite(p));o.append(d)}
+  show(a.points[0].doc,a.points[0].page,a.points[0].quote,a.points[0].page_end);o.append(el('p','note','Each quote was matched to the manual text and is marked yellow on the page. Read the cited page before you act on it.'))}
+ else{o.append(el('p','','Not found in these manuals.'),el('p','note','Closest sections, which may not answer it:'));for(const s of a.sources.slice(0,3)){const d=el('p');d.append(cite(s),s.section?' '+s.title:'');o.append(d)}}}
+async function ask(q){if(!q.trim()||busy)return;$('q').value=q;$('seen').replaceChildren();answer(await wait($('out'),'Reading the manuals, usually under a minute…','/ask',json({question:q})))}
+async function guide(){const signs=[...$('seen').querySelectorAll('input:checked')].map(i=>i.value);$('out').replaceChildren();if(busy||!signs.length)return
+ answer(await wait($('out'),'Finding this damage in the manuals, about a minute…','/guide',json({signs})))}
+async function check(file){if(!file||busy)return;const s=$('seen');$('out').replaceChildren();const form=new FormData();form.append('picture',file);form.append('kind',document.querySelector('[name=kind]:checked').value)
+ const a=await wait(s,'Looking at the picture, photos can take a minute or two…','/look',{body:form});if(!a)return
+ if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(file);const shot=el('div','shot'),im=el('img');im.alt='Your picture';im.onerror=()=>shot.remove();im.src=url;shot.append(im);s.append(shot,el('p','note',a.measured?'Spots are measured from the picture. Crop out any colour bar or text first, or it will be counted as spots.':'AI sees: '+a.subject+' ('+a.image_type+')'))
+ if(!a.is_part){s.append(el('p','','This does not look like an aircraft or composite part, so I did not search the manuals.'));return}
+ if(!a.findings.length){s.append(el('p','',(a.measured?'No hot or cold spots found.':'No damage seen.')+' This is not proof that the part is sound: small or hidden damage can be missed.'));return}
+ s.append(el('h2','',a.measured?'Spots measured in the heat map':'What the AI thinks it sees'),el('p','note',a.measured?'':'It is often wrong on photos. Check each one against your picture.'))
+ if(a.measured){const by={};a.findings.forEach((f,i)=>{(by[f.sign]??=[]).push(i+1)});for(const k in by){const l=el('label','sign'),c=el('input');c.type='checkbox';c.value=k;c.checked=true;const n=by[k].length;l.append(c,el('span','',n+' '+k+(n>1?'s':'')+' (number'+(n>1?'s ':' ')+by[k].join(', ')+'), '+(k=='hot spot'?'hotter':'colder')+' than the area right around '+(n>1?'them':'it')));s.append(l)}}
+ a.findings.forEach((f,i)=>{if(f.box){const b=el('div','box'+(a.measured?' thin':'')),[x1,y1,x2,y2]=f.box.map(v=>v/10);Object.assign(b.style,{left:x1+'%',top:y1+'%',width:x2-x1+'%',height:y2-y1+'%'});b.append(el('b','',String(i+1)));shot.append(b)}
+  if(a.measured)return
+  const l=el('label','sign'),c=el('input');c.type='checkbox';c.value=f.sign;c.checked=true;l.append(c,el('span','',(i+1)+'. '+(f.certainty=='possible'?'Possible ':'')+f.sign+', '+f.place+'. '+f.evidence));s.append(l)})
+ const again=el('button','','Search again with ticked signs');again.onclick=guide;s.append(el('p','note','Untick anything that is wrong. A picture cannot show depth or prove the cause.'),again);guide()}
+$('f').onsubmit=e=>{e.preventDefault();ask($('q').value)};$('try').onclick=e=>{if(e.target.tagName=='BUTTON')ask(e.target.textContent)}
+$('file').onchange=e=>{check(e.target.files[0]);e.target.value=''}
+const pk=$('pick');document.ondragover=e=>{e.preventDefault();pk.classList.add('over')};document.ondragleave=()=>pk.classList.remove('over');document.ondrop=e=>{e.preventDefault();pk.classList.remove('over');check(e.dataTransfer.files[0])}
+document.onpaste=e=>{const f=[...e.clipboardData.files].find(f=>f.type.startsWith('image/'));if(f){e.preventDefault();check(f)}}
+</script></html>

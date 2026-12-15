@@ -1,0 +1,3998 @@
+[
+ {
+  "question": "At what temperature should prepreg be stored?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Prepreg materials must be stored in a freezer at a temperature below 0 °F to retard the curing process.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Pre-Impregnated Products (Prepregs)",
+    "page": 345,
+    "page_end": 345,
+    "label": "7-8",
+    "label_end": "7-8"
+   },
+   {
+    "text": "",
+    "quote": "Thermoset matrix composites and structural adhesives are typically stored in sealed containers or bags at 0 ºF (-18 ºC) to retard the \"aging,\" or partial curing, of the polymer and to extend the shelf life.",
+    "doc": "AC 43-214A",
+    "section": "7.2",
+    "title": "Shelf Life and Temperature Considerations",
+    "page": 11,
+    "page_end": 11,
+    "label": "11",
+    "label_end": "11"
+   },
+   {
+    "text": "",
+    "quote": "Store prepreg, film adhesive, and foaming adhesives in a freezer at a temperature below 0 °F.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Pre-Impregnated Products (Prepregs)",
+    "page": 345,
+    "page_end": 345,
+    "label": "7-8",
+    "label_end": "7-8"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Co-curing",
+    "page": 364,
+    "page_end": 364,
+    "label": "7-27",
+    "label_end": "7-27"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "7.2",
+    "title": "Shelf Life and Temperature Considerations",
+    "page": 11,
+    "page_end": 11,
+    "label": "11",
+    "label_end": "11"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   }
+  ],
+  "seconds": 70.9,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "How long should batch number and out time records be kept?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Requiring the MO to retain the batch number, lot number, roll number, shelf life, and out time records for a specified time (recommended period is a minimum of 2 years from the time an MO depletes or disposes of the material).",
+    "doc": "AC 43-214A",
+    "section": "7.3.4",
+    "title": "Storage Procedures",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "7.3.4",
+    "title": "Storage Procedures",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "Appendix 3, 7.c",
+    "title": "Number of Batches",
+    "page": 37,
+    "page_end": 37,
+    "label": "A3-4",
+    "label_end": "A3-4"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "12.5",
+    "title": "Record Retention",
+    "page": 23,
+    "page_end": 23,
+    "label": "23",
+    "label_end": "23"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "7.3.4",
+    "title": "Storage Procedures",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   }
+  ],
+  "seconds": 42.3,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "When is the tap test not reliable?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "The tap test may not be reliable for composite layups over three plies or thicker metal skins without a calibration standard.",
+    "doc": "AC 43-214A",
+    "section": "10.1.2",
+    "title": "Audio Sonic",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.2",
+    "title": "Audio Sonic",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Automated Tap Test",
+    "page": 352,
+    "page_end": 352,
+    "label": "7-15",
+    "label_end": "7-15"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-105",
+    "title": "5-105. GENERAL",
+    "page": 302,
+    "page_end": 302,
+    "label": "5-55",
+    "label_end": "5-55"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.5 Visual Inspection, Tap Testing, and Liquid Penetrant Testing",
+    "title": "5.5 Visual Inspection, Tap Testing, and Liquid Penetrant Testing",
+    "page": 160,
+    "page_end": 160,
+    "label": "143",
+    "label_end": "143"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.5 Visual Inspection, Tap Testing, and Liquid Penetrant Testing",
+    "title": "5.5 Visual Inspection, Tap Testing, and Liquid Penetrant Testing",
+    "page": 162,
+    "page_end": 162,
+    "label": "145",
+    "label_end": "145"
+   }
+  ],
+  "seconds": 42.6,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What does a dull thud mean in a tap test?",
+  "found": true,
+  "points": [
+   {
+    "text": "A dull sound or thud means there is a void or delamination in the structure.",
+    "quote": "a dull sound or thud indicates a void or delamination",
+    "doc": "AC 43-214A",
+    "section": "10.1.2",
+    "title": "Audio Sonic",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   },
+   {
+    "text": "A dull or thud-like sound means there is a discrepant area in the structure.",
+    "quote": "a dull or thud-like sound indicates a discrepant area",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Audible Sonic Testing (Coin Tapping)",
+    "page": 352,
+    "page_end": 352,
+    "label": "7-15",
+    "label_end": "7-15"
+   },
+   {
+    "text": "A dull thud means the response is unacceptable and indicates a defect such as delamination or debonding.",
+    "quote": "A \"flat\" or \"dead\" response is considered unacceptable",
+    "doc": "AC 43.13-1B",
+    "section": "5-105.b",
+    "title": "b. A “flat” or “dead” response is considered unacceptable",
+    "page": 302,
+    "page_end": 302,
+    "label": "5-55",
+    "label_end": "5-55"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.2",
+    "title": "Audio Sonic",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Audible Sonic Testing (Coin Tapping)",
+    "page": 352,
+    "page_end": 352,
+    "label": "7-15",
+    "label_end": "7-15"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Automated Tap Test",
+    "page": 352,
+    "page_end": 352,
+    "label": "7-15",
+    "label_end": "7-15"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-105",
+    "title": "5-105. GENERAL",
+    "page": 302,
+    "page_end": 302,
+    "label": "5-55",
+    "label_end": "5-55"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.5 Visual Inspection, Tap Testing, and Liquid Penetrant Testing",
+    "title": "5.5 Visual Inspection, Tap Testing, and Liquid Penetrant Testing",
+    "page": 160,
+    "page_end": 160,
+    "label": "143",
+    "label_end": "143"
+   }
+  ],
+  "seconds": 49.9,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the main disadvantage of infrared thermography?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "A disadvantage of the infrared method is that it is harder to detect temperature differences on the outside surface during windy weather. It is generally used for inspections performed in a hangar or other maintenance facility because they benefit from reduced air movement.",
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "text": "",
+    "quote": "Some disadvantages of thermographic methods include: 1. Composite thickness limitations; 2. IR camera requires direct line of sight; 3. Sometimes requires high emissivity coatings; 4. Not widely used in industry for porosity quantification.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.2 Porosity Inspection Guidance",
+    "title": "4.2 Porosity Inspection Guidance",
+    "page": 59,
+    "page_end": 59,
+    "label": "42",
+    "label_end": "42"
+   },
+   {
+    "text": "The results of infrared thermography inspections are often very subjective and vary between different test conductors and procedures.",
+    "quote": "The downside of IRT inspections is that the results are often very subjective, varying between test conductors and with application procedures.",
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 6,
+    "page_end": 6,
+    "label": "6",
+    "label_end": "6"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 133,
+    "page_end": 133,
+    "label": "116",
+    "label_end": "116"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.2 Porosity Inspection Guidance",
+    "title": "4.2 Porosity Inspection Guidance",
+    "page": 58,
+    "page_end": 58,
+    "label": "41",
+    "label_end": "41"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.2 Porosity Inspection Guidance",
+    "title": "4.2 Porosity Inspection Guidance",
+    "page": 59,
+    "page_end": 59,
+    "label": "42",
+    "label_end": "42"
+   },
+   {
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 6,
+    "page_end": 6,
+    "label": "6",
+    "label_end": "6"
+   }
+  ],
+  "seconds": 72.6,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What can thermography detect?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "changes in thickness and porosity can all be detected using thermography. Thermography can typically detect flaws in a composite panel or repair patch, or at the bonded interface between the panel and a supporting sandwich core or solid substrate.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 128,
+    "page_end": 128,
+    "label": "111",
+    "label_end": "111"
+   },
+   {
+    "text": "",
+    "quote": "This technique produces an image of invisible (to our eyes) infrared light emitted by the object due to its thermal condition. The MO may use thermography to detect corrosion, subsurface damages, and degradation of skins, structural members, and joints.",
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "text": "Thermography detects flaws by showing abnormal temperature variations during normal or artificial heating and cooling.",
+    "quote": "Thermography is an NDI technique that uses radiant electromagnetic thermal energy to detect flaws. The presence of a flaw is indicated by an abnormal temperature variant when the item is subjected to normal heating and cooling conditions inherent to the in-service life, and/or when artificially heated or cooled.",
+    "doc": "AC 43.13-1B",
+    "section": "5-120",
+    "title": "5-120. GENERAL",
+    "page": 304,
+    "page_end": 304,
+    "label": "5-57",
+    "label_end": "5-57"
+   },
+   {
+    "text": "Thermography can detect various inclusions in a composite panel.",
+    "quote": "Thermography is a very effective method to detect various inclusions in a composite panel. Its large area and fast inspection capabilities make it ideal for use as a first route inspection technique.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 82,
+    "page_end": 82,
+    "label": "65",
+    "label_end": "65"
+   },
+   {
+    "text": "Thermography detects defects or material property changes by analyzing the cooling behavior after heat deposition.",
+    "quote": "The temperature recorded in the heated region is used to analyze the cooling behavior after heat deposition detecting the presence of defects or material property changes.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 133,
+    "page_end": 133,
+    "label": "116",
+    "label_end": "116"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 127,
+    "page_end": 127,
+    "label": "110",
+    "label_end": "110"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-120",
+    "title": "5-120. GENERAL",
+    "page": 304,
+    "page_end": 304,
+    "label": "5-57",
+    "label_end": "5-57"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 82,
+    "page_end": 82,
+    "label": "65",
+    "label_end": "65"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 133,
+    "page_end": 133,
+    "label": "116",
+    "label_end": "116"
+   }
+  ],
+  "seconds": 82.5,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the smallest defect a C-scan can practically detect?",
+  "found": true,
+  "points": [
+   {
+    "text": "The smallest defect a C-scan can practically detect is 0.01 square inch in magnitude, though practical limits are typically around 0.5 inch by 0.5 inch.",
+    "quote": "C-scans provide detailed images and location of defects and are capable of detecting defects in the magnitude of 0.01 square inch. That said, the practical limits are typically on the order of 0.5 inch x 0.5 inch defect detectability.",
+    "doc": "AC 43-214A",
+    "section": "10.1.4",
+    "title": "Ultrasonic",
+    "page": 20,
+    "page_end": 21,
+    "label": "20",
+    "label_end": "21"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.4",
+    "title": "Ultrasonic",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 79,
+    "page_end": 79,
+    "label": "62",
+    "label_end": "62"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.1 Ultrasound",
+    "title": "5.1 Ultrasound",
+    "page": 124,
+    "page_end": 124,
+    "label": "107",
+    "label_end": "107"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 89,
+    "page_end": 89,
+    "label": "72",
+    "label_end": "72"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.1 Ultrasound",
+    "title": "5.1 Ultrasound",
+    "page": 123,
+    "page_end": 123,
+    "label": "106",
+    "label_end": "106"
+   }
+  ],
+  "seconds": 52.9,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What pressure does a vacuum bag give?",
+  "found": true,
+  "points": [
+   {
+    "text": "A vacuum bag gives atmospheric pressure, which consolidates the plies.",
+    "quote": "A vacuum pump is used to evacuate air and volatiles from the vacuum bag so that atmospheric pressure consolidates the plies.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Equipment",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   },
+   {
+    "text": "A vacuum bag gives atmospheric pressure that bears on the repair.",
+    "quote": "Air is then removed from the bag, which allows repair plies to be drawn together with no air trapped in between. Atmospheric pressure bears on the repair and a strong, secure bond is created.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Bag Materials",
+    "page": 356,
+    "page_end": 356,
+    "label": "7-19",
+    "label_end": "7-19"
+   },
+   {
+    "text": "A vacuum bag applies varying levels of vacuum to the part.",
+    "quote": "The vacuum bag is also used to apply varying levels of vacuum to the part.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Autoclave",
+    "page": 360,
+    "page_end": 360,
+    "label": "7-23",
+    "label_end": "7-23"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Bagging Techniques",
+    "page": 368,
+    "page_end": 368,
+    "label": "7-31",
+    "label_end": "7-31"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Equipment",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Bag",
+    "page": 358,
+    "page_end": 358,
+    "label": "358",
+    "label_end": "358"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Bag Materials",
+    "page": 356,
+    "page_end": 356,
+    "label": "7-19",
+    "label_end": "7-19"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Autoclave",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   }
+  ],
+  "seconds": 36.3,
+  "cited_ok": false,
+  "fact_ok": false,
+  "pass": false
+ },
+ {
+  "question": "Why must a composite part be dried before a bonded repair?",
+  "found": true,
+  "points": [
+   {
+    "text": "A composite part must be completely dried before a bonded repair to prevent delaminations and face sheet separation during the repair cycle.",
+    "quote": "The structure must be completely dried in accordance with the FAA-approved or accepted repair or alteration process. Drying the damaged composite for a period of time (below the temperature of boiling water) suppresses the tendency for delaminations and face sheet separation in the repair or alteration cycle.",
+    "doc": "AC 43-214A",
+    "section": "9.3.4.3",
+    "title": "Drying",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   },
+   {
+    "text": "",
+    "quote": "For bonded repairs or alterations where the MO reuses some composite parts, a moisture dry-out capability should be available to adequately dry the entire part before layup and bonding of the repair or alteration.",
+    "doc": "AC 43-214A",
+    "section": "8.9",
+    "title": "Part Drying Capability",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   },
+   {
+    "text": "Moisture in composite parts can cause delaminations during the cure cycle, so drying is necessary to prevent this.",
+    "quote": "Moisture in composites can frequently cause delaminations away from the repair or alteration location during the repair or alteration cure cycle.",
+    "doc": "AC 43-214A",
+    "section": "9.3.4.3",
+    "title": "Drying",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   },
+   {
+    "text": "In honeycomb structures, moisture can cause face sheets to separate from the core, so drying is essential to prevent this.",
+    "quote": "In honeycomb structure, it can result in blown face sheets (face sheets separated from the core).",
+    "doc": "AC 43-214A",
+    "section": "9.3.4.3",
+    "title": "Drying",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "9.3.4.3",
+    "title": "Drying",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Secondary Bonding",
+    "page": 364,
+    "page_end": 364,
+    "label": "7-27",
+    "label_end": "7-27"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "8.9",
+    "title": "Part Drying Capability",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Co-bonding",
+    "page": 365,
+    "page_end": 365,
+    "label": "7-28",
+    "label_end": "7-28"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "External Bonded Patch Repairs",
+    "page": 380,
+    "page_end": 380,
+    "label": "7-43",
+    "label_end": "7-43"
+   }
+  ],
+  "seconds": 58.4,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Why are there size limits on bonded repairs?",
+  "found": true,
+  "points": [
+   {
+    "text": "Size limits on bonded repairs are needed to reduce the risk of catastrophic structural failure caused by undetectable disbond or weak bond conditions, even if the repair meets airworthiness regulations.",
+    "quote": "Bonded repairs require significant substantiating data. Even when meeting all relevant airworthiness regulations, repair size limits are required to reduce the risk of catastrophic structural failure due to potentially undetectable disbond and weak bond conditions in a bonded repair.",
+    "doc": "AC 43-214A",
+    "section": "9.3.1",
+    "title": "Evaluation of Repair Size Limits",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   },
+   {
+    "text": "",
+    "quote": "Bonded repairs to critical structure should have a second size limit based on residual strength capability, as specified in policy statement PS-AIR-20-130-01.",
+    "doc": "AC 43-214A",
+    "section": "9.3.1",
+    "title": "Evaluation of Repair Size Limits",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   },
+   {
+    "text": "Size limits on bonded repairs are necessary because the failure of a bonded joint could lead to a catastrophic loss of the airplane, and maximum disbond levels must be determined by analysis or testing.",
+    "quote": "the failure of which would result in catastrophic loss of the airplane, the limit load capacity must be substantiated by one of the following methods—(i) The maximum disbonds of each bonded joint consistent with the capability to withstand the loads in paragraph (a)(3) of this section must be determined by analysis, tests, or both. Disbonds of each bonded joint greater than this must be prevented by design features;",
+    "doc": "AC 20-107B",
+    "section": "6.c(3)(a)",
+    "title": "For any bonded joint, § 23.573(a)(5) states in part",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "9.3.1",
+    "title": "Evaluation of Repair Size Limits",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "External Bonded Patch Repairs",
+    "page": 380,
+    "page_end": 380,
+    "label": "7-43",
+    "label_end": "7-43"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "10.c",
+    "title": "Substantiation of Repair",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(3)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Bolted Repairs",
+    "page": 381,
+    "page_end": 381,
+    "label": "7-44",
+    "label_end": "7-44"
+   }
+  ],
+  "seconds": 67.0,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Who decides if a repair is major or minor?",
+  "found": true,
+  "points": [
+   {
+    "text": "The Maintenance Organization (MO) decides if a repair is major or minor.",
+    "quote": "It is the MO’s responsibility to classify repairs as major or minor.",
+    "doc": "AC 43-214A",
+    "section": "9.2",
+    "title": "Repair Classification",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "9.2",
+    "title": "Repair Classification",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Approval of Repair",
+    "page": 254,
+    "page_end": 254,
+    "label": "4-92",
+    "label_end": "4-92"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Approval of Repair",
+    "page": 255,
+    "page_end": 255,
+    "label": "4-93",
+    "label_end": "4-93"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "5.1.3",
+    "title": "Approved Data",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "3-40",
+    "title": "3-40. GENERAL",
+    "page": 149,
+    "page_end": 149,
+    "label": "3-31",
+    "label_end": "3-31"
+   }
+  ],
+  "seconds": 29.4,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Which drill bits should I use on carbon composite?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Drill bits used for carbon fiber and fiberglass are made from diamond-coated material or solid carbide because the fibers are so hard that standard high-speed steel (HSS) drill bits do not last long.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 387,
+    "page_end": 387,
+    "label": "7-50",
+    "label_end": "7-50"
+   },
+   {
+    "text": "",
+    "quote": "Drill bits used for carbon fiber are made from carbide or are diamond coated to increase drill life and to produce an accurate hole.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 388,
+    "page_end": 388,
+    "label": "7-51",
+    "label_end": "7-51"
+   },
+   {
+    "text": "Carbon fiber structures require special flat flute or four-flute drills due to their hardness and abrasiveness.",
+    "quote": "Structures made from carbon fiber and epoxy resin are very hard and abrasive, requiring special flat flute drills or similar four-flute drills.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 387,
+    "page_end": 387,
+    "label": "7-50",
+    "label_end": "7-50"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 387,
+    "page_end": 387,
+    "label": "7-50",
+    "label_end": "7-50"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "8.13",
+    "title": "Cutting Tools",
+    "page": 15,
+    "page_end": 15,
+    "label": "15",
+    "label_end": "15"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 388,
+    "page_end": 388,
+    "label": "7-51",
+    "label_end": "7-51"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 387,
+    "page_end": 387,
+    "label": "7-50",
+    "label_end": "7-50"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 386,
+    "page_end": 386,
+    "label": "7-49",
+    "label_end": "7-49"
+   }
+  ],
+  "seconds": 64.7,
+  "cited_ok": false,
+  "fact_ok": true,
+  "pass": false
+ },
+ {
+  "question": "How can I find the full extent of hidden impact damage?",
+  "found": true,
+  "points": [
+   {
+    "text": "XCT can detect all types of internal damage in composites, such as fiber breaks, cracks, and delaminations, providing a complete view of the damage.",
+    "quote": "XCT is capable of detecting fiber tow breakage, matrix cracking, and delaminations—giving a full picture of the damage state.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 108,
+    "page_end": 108,
+    "label": "91",
+    "label_end": "91"
+   },
+   {
+    "text": "",
+    "quote": "Depending on the size of the specimen, which determines the achievable resolution, impact damage is generally detectable with XCT.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 108,
+    "page_end": 108,
+    "label": "91",
+    "label_end": "91"
+   },
+   {
+    "text": "Rotating the composite data volume to align the surface with a CT slice helps clearly see internal damage like disbonds and cracks.",
+    "quote": "Visualization of the disbonds, fiber tow breakage, and matrix cracking, all typical of impact damage in composites, is facilitated by rotating the data volume such that the surface of the composite is aligned with the x-, y- or z-plane of the CT slice direction.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 108,
+    "page_end": 108,
+    "label": "91",
+    "label_end": "91"
+   },
+   {
+    "text": "Impact damage spreads through the layers of composite material in a rotating butterfly pattern.",
+    "quote": "Impacts create a characteristic rotating ‘butterfly’ pattern through the thickness of the composite.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.1 Descriptions and Characteristics of Defect Types",
+    "title": "4.1 Descriptions and Characteristics of Defect Types",
+    "page": 39,
+    "page_end": 39,
+    "label": "22",
+    "label_end": "22"
+   },
+   {
+    "text": "In composites, barely visible impact damage can cause serious internal damage without any visible surface marks.",
+    "quote": "Unlike metals, BVID in composites can result in significant subsurface damage with little surface indentation.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.1 Descriptions and Characteristics of Defect Types",
+    "title": "4.1 Descriptions and Characteristics of Defect Types",
+    "page": 40,
+    "page_end": 40,
+    "label": "23",
+    "label_end": "23"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(b)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 108,
+    "page_end": 108,
+    "label": "91",
+    "label_end": "91"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 101,
+    "page_end": 101,
+    "label": "84",
+    "label_end": "84"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "7.f",
+    "title": "Proof of Structure – Static",
+    "page": 10,
+    "page_end": 10,
+    "label": "10",
+    "label_end": "10"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.1 Descriptions and Characteristics of Defect Types",
+    "title": "4.1 Descriptions and Characteristics of Defect Types",
+    "page": 39,
+    "page_end": 39,
+    "label": "22",
+    "label_end": "22"
+   }
+  ],
+  "seconds": 84.9,
+  "cited_ok": false,
+  "fact_ok": false,
+  "pass": false
+ },
+ {
+  "question": "What is the difference between out time and out life?",
+  "found": true,
+  "points": [
+   {
+    "text": "Out time is the total time a material spends out of freezer storage.",
+    "quote": "The cumulative length of time a material spends out of freezer storage.",
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 2,
+    "page_end": 2,
+    "label": "2",
+    "label_end": "2"
+   },
+   {
+    "text": "",
+    "quote": "The cumulative length of time a material may be out of freezer storage, prior to curing, and still maintain the required processability characteristics and mechanical properties. Also known as a limit on the amount of accumulated out time before further action needs to be taken to ensure the raw material is still usable (also known as work life).",
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 2,
+    "page_end": 2,
+    "label": "2",
+    "label_end": "2"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 2,
+    "page_end": 2,
+    "label": "2",
+    "label_end": "2"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 3,
+    "page_end": 3,
+    "label": "3",
+    "label_end": "3"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 2,
+    "page_end": 2,
+    "label": "2",
+    "label_end": "2"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "9.3.6.1",
+    "title": "Layup",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   }
+  ],
+  "seconds": 29.8,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Can I stack prepreg rolls on top of each other?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Stacking of rolls on top of one another is not allowed.",
+    "doc": "AC 43-214A",
+    "section": "7.3.1",
+    "title": "Support of Material",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 362,
+    "page_end": 362,
+    "label": "7-25",
+    "label_end": "7-25"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Pre-Impregnated Products (Prepregs)",
+    "page": 345,
+    "page_end": 345,
+    "label": "7-8",
+    "label_end": "7-8"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "7.3.1",
+    "title": "Support of Material",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Co-curing",
+    "page": 364,
+    "page_end": 364,
+    "label": "7-27",
+    "label_end": "7-27"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   }
+  ],
+  "seconds": 37.0,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What must the shop record include?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "The record must address each critical step required during the fabrication process and must include in-process QC checks that the MO must complete before moving to the next process step. The FAA recommends that the shop record identify the part number, process and material specification numbers, adhesive/prepreg roll number, ply number and orientation, cure parameters, date, and the results of specimen testing.",
+    "doc": "AC 43-214A",
+    "section": "9.3.11",
+    "title": "Documentation",
+    "page": 19,
+    "page_end": 19,
+    "label": "19",
+    "label_end": "19"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "9.3.11",
+    "title": "Documentation",
+    "page": 19,
+    "page_end": 19,
+    "label": "19",
+    "label_end": "19"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "12.5",
+    "title": "Record Retention",
+    "page": 23,
+    "page_end": 23,
+    "label": "23",
+    "label_end": "23"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "7.3.4",
+    "title": "Storage Procedures",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "12.2",
+    "title": "Material Traceability",
+    "page": 22,
+    "page_end": 22,
+    "label": "22",
+    "label_end": "22"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "12.4",
+    "title": "Product Conformity and Airworthiness",
+    "page": 22,
+    "page_end": 22,
+    "label": "22",
+    "label_end": "22"
+   }
+  ],
+  "seconds": 37.0,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What scarf ratio should I use for a scarf repair?",
+  "found": true,
+  "points": [
+   {
+    "text": "The scarf angle should be less than 12 to 1 (which is less than 5 degrees) to minimize shear strains along the bond line after the repair patch is applied.",
+    "quote": "The taper slope ratio, also known as the scarf angle, should be less than 12 to 1 (< 5°) to minimize the shear strains along the bond line after the repair patch is applied.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Solid Laminates",
+    "page": 375,
+    "page_end": 375,
+    "label": "7-38",
+    "label_end": "7-38"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Solid Laminates",
+    "page": 375,
+    "page_end": 375,
+    "label": "7-38",
+    "label_end": "7-38"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "3-3.a(4)",
+    "title": "(4) Cover the entire repair with peel ply and carefully work out all of the air",
+    "page": 125,
+    "page_end": 125,
+    "label": "3-7",
+    "label_end": "3-7"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "3-3",
+    "title": "3-3. REPAIRING HOLES",
+    "page": 122,
+    "page_end": 122,
+    "label": "3-4",
+    "label_end": "3-4"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "3-3.a(3)",
+    "title": "(3) Make a sandwich by laying a second layer of peel ply over the patch before c",
+    "page": 124,
+    "page_end": 124,
+    "label": "3-6",
+    "label_end": "3-6"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "External Bonded Patch Repairs",
+    "page": 380,
+    "page_end": 380,
+    "label": "7-43",
+    "label_end": "7-43"
+   }
+  ],
+  "seconds": 46.0,
+  "cited_ok": true,
+  "fact_ok": false,
+  "pass": false
+ },
+ {
+  "question": "What is the maximum allowed dent depth on a wing skin?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Patches",
+    "page": 259,
+    "page_end": 259,
+    "label": "4-97",
+    "label_end": "4-97"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "4-50.b",
+    "title": "b. Any repair made on an aircraft structure must allow all of the stresses to en",
+    "page": 165,
+    "page_end": 165,
+    "label": "4-14",
+    "label_end": "4-14"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Inspection Openings",
+    "page": 270,
+    "page_end": 270,
+    "label": "4-108",
+    "label_end": "4-108"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Basic Principles of Sheet Metal Repair",
+    "page": 247,
+    "page_end": 247,
+    "label": "4-85",
+    "label_end": "4-85"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Leading Edge Repair",
+    "page": 267,
+    "page_end": 267,
+    "label": "4-105",
+    "label_end": "4-105"
+   }
+  ],
+  "seconds": 39.3,
+  "pass": true
+ },
+ {
+  "question": "What infrared camera resolution is required for thermography?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.2 Porosity Inspection Guidance",
+    "title": "4.2 Porosity Inspection Guidance",
+    "page": 58,
+    "page_end": 58,
+    "label": "41",
+    "label_end": "41"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.2 Porosity Inspection Guidance",
+    "title": "4.2 Porosity Inspection Guidance",
+    "page": 59,
+    "page_end": 59,
+    "label": "42",
+    "label_end": "42"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 105,
+    "page_end": 105,
+    "label": "88",
+    "label_end": "88"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 133,
+    "page_end": 133,
+    "label": "116",
+    "label_end": "116"
+   }
+  ],
+  "seconds": 39.4,
+  "pass": true
+ },
+ {
+  "question": "What torque should I apply to the wheel nuts?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Blind Bolts",
+    "page": 216,
+    "page_end": 216,
+    "label": "4-54",
+    "label_end": "4-54"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "6-68",
+    "title": "6-68. WHEEL WELLS AND LANDING GEAR",
+    "page": 324,
+    "page_end": 324,
+    "label": "6-18",
+    "label_end": "6-18"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Forming with an English Wheel",
+    "page": 187,
+    "page_end": 187,
+    "label": "4-25",
+    "label_end": "4-25"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Forming with an English Wheel",
+    "page": 187,
+    "page_end": 187,
+    "label": "4-25",
+    "label_end": "4-25"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Grinding Wheels",
+    "page": 174,
+    "page_end": 174,
+    "label": "4-12",
+    "label_end": "4-12"
+   }
+  ],
+  "seconds": 29.7,
+  "pass": true
+ },
+ {
+  "question": "How much does a composite repair cost?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Curing of Composite Materials",
+    "page": 368,
+    "page_end": 368,
+    "label": "7-31",
+    "label_end": "7-31"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Bolted Repairs",
+    "page": 381,
+    "page_end": 381,
+    "label": "7-44",
+    "label_end": "7-44"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Fiberglass Molded Mat Repairs",
+    "page": 377,
+    "page_end": 377,
+    "label": "7-40",
+    "label_end": "7-40"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Saturation Techniques",
+    "page": 366,
+    "page_end": 366,
+    "label": "7-29",
+    "label_end": "7-29"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Secondary Bonding",
+    "page": 364,
+    "page_end": 364,
+    "label": "7-27",
+    "label_end": "7-27"
+   }
+  ],
+  "seconds": 24.6,
+  "pass": true
+ },
+ {
+  "question": "What is the Double Vacuum Bag Debulk used for?",
+  "found": true,
+  "points": [
+   {
+    "text": "The Double Vacuum Bag Debulk is used to fabricate wet layup or prepreg repair laminates.",
+    "quote": "The double vacuum bag process is used to fabricate wet layup or prepreg repair laminates.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "External Bonded Patch Repairs",
+    "page": 378,
+    "page_end": 378,
+    "label": "7-41",
+    "label_end": "7-41"
+   },
+   {
+    "text": "Double Vacuum Bag Debulk is used to compact an uncured laminate under vacuum and/or moderate heat and pressure to remove air, ensure seating on the tool, and prevent wrinkles.",
+    "quote": "Debulk. Compacting of an uncured laminate under vacuum and/or moderate heat and pressure (i.e., non-curing conditions) to remove air, to ensure seating on the tool, and to prevent wrinkles.",
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 2,
+    "page_end": 2,
+    "label": "2",
+    "label_end": "2"
+   },
+   {
+    "text": "Double Vacuum Bag Debulk is used as a method for temperature and pressure control in composite repairs.",
+    "quote": "Other methods used for temperature and pressure control include vacuum bagging, Double Vacuum Bag Debulk (DVD), thermal blanket, mechanical pressure, heat lamp, and heat gun.",
+    "doc": "AC 43-214A",
+    "section": "8.3",
+    "title": "Other Methods",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "External Bonded Patch Repairs",
+    "page": 378,
+    "page_end": 378,
+    "label": "7-41",
+    "label_end": "7-41"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Compaction Table",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "8.3",
+    "title": "Other Methods",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 2,
+    "page_end": 2,
+    "label": "2",
+    "label_end": "2"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Bag",
+    "page": 358,
+    "page_end": 358,
+    "label": "358",
+    "label_end": "358"
+   }
+  ],
+  "seconds": 42.7,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What eating rules apply in the clean room?",
+  "found": true,
+  "points": [
+   {
+    "text": "The maintenance organization must prohibit eating and smoking in clean rooms and ensure that other technician work does not introduce contaminants.",
+    "quote": "an MO must prohibit eating and smoking in these areas and ensure that other work by technicians does not introduce contaminants into the repair or alteration.",
+    "doc": "AC 43-214A",
+    "section": "8.4",
+    "title": "Layup and Clean Rooms",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "8.4",
+    "title": "Layup and Clean Rooms",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "9.3.4.2",
+    "title": "Cleaning",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "3-25.c",
+    "title": "c. Do not attempt hand polishing or buffing until the surface is clean",
+    "page": 147,
+    "page_end": 147,
+    "label": "3-29",
+    "label_end": "3-29"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "6-90",
+    "title": "6-90. SAFETY PRECAUTIONS",
+    "page": 327,
+    "page_end": 327,
+    "label": "6-21",
+    "label_end": "6-21"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-62",
+    "title": "5-62. BASIC STEPS TO PERFORM PENETRATION INSPECTION",
+    "page": 283,
+    "page_end": 283,
+    "label": "5-36",
+    "label_end": "5-36"
+   }
+  ],
+  "seconds": 27.2,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Can ultrasound tell voids from small delaminations?",
+  "found": true,
+  "points": [
+   {
+    "text": "Ultrasound cannot tell voids from small delaminations because they have the same attenuation characteristics.",
+    "quote": "A disadvantage of the ultrasonic method is the inability to distinguish between voids and small delaminations since the attenuation characteristics of the two flaws are identical.",
+    "doc": "AC 43-214A",
+    "section": "10.1.4.3",
+    "title": "Ultrasonic",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.1 Ultrasound",
+    "title": "5.1 Ultrasound",
+    "page": 123,
+    "page_end": 123,
+    "label": "106",
+    "label_end": "106"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.1 Ultrasound",
+    "title": "5.1 Ultrasound",
+    "page": 124,
+    "page_end": 124,
+    "label": "107",
+    "label_end": "107"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.1 Ultrasound",
+    "title": "5.1 Ultrasound",
+    "page": 122,
+    "page_end": 122,
+    "label": "105",
+    "label_end": "105"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.4.3",
+    "title": "Ultrasonic",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.1 Descriptions and Characteristics of Defect Types",
+    "title": "4.1 Descriptions and Characteristics of Defect Types",
+    "page": 33,
+    "page_end": 33,
+    "label": "16",
+    "label_end": "16"
+   }
+  ],
+  "seconds": 40.1,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What tests are used for adhesive bonding?",
+  "found": true,
+  "points": [
+   {
+    "text": "The tests used for adhesive bonding are lap shear, wedge, climbing drum, T-peel, and fracture toughness (G Ic) tests.",
+    "quote": "For adhesive bonding, appropriate tests include lap shear, wedge, climbing drum, T-peel, and fracture toughness (G Ic) tests.",
+    "doc": "AC 43-214A",
+    "section": "6.2.7.4",
+    "title": "Mechanical Tests",
+    "page": 11,
+    "page_end": 11,
+    "label": "11",
+    "label_end": "11"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 4,
+    "page_end": 4,
+    "label": "4",
+    "label_end": "4"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(2)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-95.b",
+    "title": "b. Operation",
+    "page": 300,
+    "page_end": 300,
+    "label": "5-53",
+    "label_end": "5-53"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-94.d(1)",
+    "title": "(1) The reference standard must be similar to the test part regarding material,",
+    "page": 295,
+    "page_end": 295,
+    "label": "5-48",
+    "label_end": "5-48"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "6.2.7.4",
+    "title": "Mechanical Tests",
+    "page": 11,
+    "page_end": 11,
+    "label": "11",
+    "label_end": "11"
+   }
+  ],
+  "seconds": 31.1,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Do minor repairs need FAA approval?",
+  "found": true,
+  "points": [
+   {
+    "text": "Minor repairs do not require FAA approval.",
+    "quote": "Minor repairs and alterations, and minor changes to previously approved data, do not require FAA approval.",
+    "doc": "AC 43-214A",
+    "section": "5.1.2",
+    "title": "FAA Approval",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "5.1.2",
+    "title": "FAA Approval",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Approval of Repair",
+    "page": 254,
+    "page_end": 254,
+    "label": "4-92",
+    "label_end": "4-92"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "9.2",
+    "title": "Repair Classification",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "5.1.3",
+    "title": "Approved Data",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Approval of Repair",
+    "page": 255,
+    "page_end": 255,
+    "label": "4-93",
+    "label_end": "4-93"
+   }
+  ],
+  "seconds": 25.0,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What should be done with material past its shelf life?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Requiring that the MO scrap or recertify materials that have exceeded their shelf life or out time limit in accordance with the applicable material specification or other FAA-approved procedures.",
+    "doc": "AC 43-214A",
+    "section": "7.3.4",
+    "title": "Storage Procedures",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "7.2",
+    "title": "Shelf Life and Temperature Considerations",
+    "page": 11,
+    "page_end": 11,
+    "label": "11",
+    "label_end": "11"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "2",
+    "title": "DEFINITIONS",
+    "page": 3,
+    "page_end": 3,
+    "label": "3",
+    "label_end": "3"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "7.3.4",
+    "title": "Storage Procedures",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "7.1",
+    "title": "General",
+    "page": 11,
+    "page_end": 11,
+    "label": "11",
+    "label_end": "11"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Prepreg",
+    "page": 363,
+    "page_end": 363,
+    "label": "7-26",
+    "label_end": "7-26"
+   }
+  ],
+  "seconds": 24.9,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is shearography?",
+  "found": true,
+  "points": [
+   {
+    "text": "Shearography is an optical inspection technique that detects anomalies by imaging tiny surface changes caused by applying stress.",
+    "quote": "A high throughput optical inspection technique, shearography uses a common path, laser-based imaging interferometer to detect, measure, and locate anomalies by imaging submicroscopic changes to a test part surface when an appropriate stress is applied.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 149,
+    "page_end": 149,
+    "label": "132",
+    "label_end": "132"
+   },
+   {
+    "text": "Shearography works by detecting small surface deformations caused by changes in load when a structure is stressed.",
+    "quote": "Shearography NDT is based on the phenomenon that when an object is subjected to a change in load, subsurface anomalies can produce slight local deformations on the surface.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 150,
+    "page_end": 150,
+    "label": "133",
+    "label_end": "133"
+   },
+   {
+    "text": "Shearography does not require a liquid couplant, keeping test parts dry and free from contamination.",
+    "quote": "Shearography does not use any liquid couplant so the test parts remain dry and uncontaminated.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 156,
+    "page_end": 156,
+    "label": "139",
+    "label_end": "139"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 149,
+    "page_end": 149,
+    "label": "132",
+    "label_end": "132"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 151,
+    "page_end": 151,
+    "label": "134",
+    "label_end": "134"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 151,
+    "page_end": 151,
+    "label": "134",
+    "label_end": "134"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 156,
+    "page_end": 156,
+    "label": "139",
+    "label_end": "139"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.4 Shearography",
+    "title": "5.4 Shearography",
+    "page": 157,
+    "page_end": 157,
+    "label": "140",
+    "label_end": "140"
+   }
+  ],
+  "seconds": 68.8,
+  "cited_ok": false,
+  "fact_ok": true,
+  "pass": false
+ },
+ {
+  "question": "What vacuum level in inches of mercury is required?",
+  "found": true,
+  "points": [
+   {
+    "text": "A minimum vacuum of 22 inches of mercury is required.",
+    "quote": "A minimum vacuum of 22 inches of mercury is required.",
+    "doc": "AC 43.13-1B",
+    "section": "3-4.b(l)",
+    "title": "(l) Connect the vacuum source and smooth the bag by hand pressure as the air is",
+    "page": 130,
+    "page_end": 130,
+    "label": "3-12",
+    "label_end": "3-12"
+   },
+   {
+    "text": "A minimum vacuum of 22 inches of mercury is required during the cure cycle.",
+    "quote": "Keep a minimum vacuum of 22 inches of mercury during the cure cycle.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Damage Requiring Core Replacement & Repair to One or Both Faceplates",
+    "page": 374,
+    "page_end": 374,
+    "label": "7-37",
+    "label_end": "7-37"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Equipment",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Layup Tapes",
+    "page": 358,
+    "page_end": 358,
+    "label": "358",
+    "label_end": "358"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Vacuum Bag",
+    "page": 358,
+    "page_end": 358,
+    "label": "358",
+    "label_end": "358"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "3-4.b(j)",
+    "title": "(j) Cover with a suitable vacuum bag, smoothed to minimize wrinkles",
+    "page": 130,
+    "page_end": 130,
+    "label": "3-12",
+    "label_end": "3-12"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Damage Requiring Core Replacement & Repair to One or Both Faceplates",
+    "page": 373,
+    "page_end": 373,
+    "label": "7-36",
+    "label_end": "7-36"
+   }
+  ],
+  "seconds": 36.5,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is Category 2 damage?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Category 2: Damage that can be reliably detected by scheduled or directed field inspections performed at specified intervals. Structural substantiation for Category 2 damage includes demonstration of a reliable inspection method and interval while retaining loads above limit load capability. The residual strength for a given Category 2 damage may depend on the chosen inspection interval and method of inspection. Some examples of Category 2 damage include visible impact damage (VID), VID (ranging in size from small to large), deep gouges or scratches, manufacturing mistakes not evident in the factory, detectable delamination or debonding, and major local heat or environmental degradation that will sustain sufficient residual strength until found. This type of damage should not grow or, if slow or arrested growth occurs, the level of residual strength retained for the inspection interval is sufficiently above limit load capability.",
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(ii)",
+    "title": "Category 2",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(ii)",
+    "title": "Category 2",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(iii)",
+    "title": "Category 3",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(6)(b)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "Appendix 2, 4",
+    "title": "Category of Damage",
+    "page": 31,
+    "page_end": 31,
+    "label": "A2-1",
+    "label_end": "A2-1"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(iv)",
+    "title": "Category 4",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   }
+  ],
+  "seconds": 37.2,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Which damage category covers birdstrikes and tire bursts?",
+  "found": true,
+  "points": [
+   {
+    "text": "Birdstrikes and tire bursts are examples of Category 4 damage.",
+    "quote": "Some examples of Category 4 damage include rotor burst, birdstrikes (as specified in the regulations), tire bursts, and severe in-flight hail.",
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(iv)",
+    "title": "Category 4",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(iv)",
+    "title": "Category 4",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(v)",
+    "title": "Category 5",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(6)(b)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 18,
+    "page_end": 18,
+    "label": "18",
+    "label_end": "18"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(iii)",
+    "title": "Category 3",
+    "page": 13,
+    "page_end": 13,
+    "label": "13",
+    "label_end": "13"
+   }
+  ],
+  "seconds": 28.4,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is a weak bond?",
+  "found": true,
+  "points": [
+   {
+    "text": "A weak bond is a bond line that has mechanical properties lower than expected and cannot be detected by normal nondestructive inspection procedures, mainly because of poor chemical bonding.",
+    "quote": "Weak Bond: A bond line with mechanical properties lower than expected, but without any possibility to detect that by normal NDI procedures. Such situation is mainly due to a poor chemical bonding.",
+    "doc": "AC 20-107B",
+    "section": "Appendix 2, 29",
+    "title": "Weak Bond",
+    "page": 33,
+    "page_end": 33,
+    "label": "A3-3",
+    "label_end": "A3-3"
+   },
+   {
+    "text": "A weak bond exists when a bonded joint is subjected to peel forces or long-term environmental exposure, or both, due to the absence of chemical bonding.",
+    "quote": "Without chemical bonding, the so-called condition of a \"weak bond\" exists when the bonded joint is either loaded by peel forces or exposed to the environment over a long period of time, or both.",
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 4,
+    "page_end": 5,
+    "label": "4",
+    "label_end": "5"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "Appendix 2, 29",
+    "title": "Weak Bond",
+    "page": 33,
+    "page_end": 33,
+    "label": "A3-3",
+    "label_end": "A3-3"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(3)(b)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 4,
+    "page_end": 4,
+    "label": "4",
+    "label_end": "4"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.6 Other NDE Techniques and Tools",
+    "title": "5.6 Other NDE Techniques and Tools",
+    "page": 186,
+    "page_end": 186,
+    "label": "169",
+    "label_end": "169"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-95",
+    "title": "5-95. BOND TESTING INSTRUMENTS",
+    "page": 299,
+    "page_end": 299,
+    "label": "5-52",
+    "label_end": "5-52"
+   }
+  ],
+  "seconds": 35.5,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the difference between a disbond and a delamination?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "An area within a bonded interface between two adherends in which an adhesion failure or separation has occurred. It may occur at any time during the life of the substructure and may arise from a wide variety of causes. Also, colloquially, an area of separation between two laminae in the finished laminate (in this case, the term \"delamination\" is normally preferred).",
+    "doc": "AC 20-107B",
+    "section": "Appendix 2, 14",
+    "title": "Disbond",
+    "page": 32,
+    "page_end": 32,
+    "label": "A3-2",
+    "label_end": "A3-2"
+   },
+   {
+    "text": "A delamination is specifically the separation between plies in a laminate.",
+    "quote": "Delaminations are the separation between plies in a laminate.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.1 Descriptions and Characteristics of Defect Types",
+    "title": "4.1 Descriptions and Characteristics of Defect Types",
+    "page": 34,
+    "page_end": 34,
+    "label": "17",
+    "label_end": "17"
+   },
+   {
+    "text": "",
+    "quote": "Delaminations form on the interface between the layers in the laminate. Delaminations may form from matrix cracks that grow into the interlaminar layer or from low-energy impact. Debonds can also form from production nonadhesion along",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Delamination & Debonds",
+    "page": 350,
+    "page_end": 350,
+    "label": "7-13",
+    "label_end": "7-13"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "Appendix 2, 14",
+    "title": "Disbond",
+    "page": 32,
+    "page_end": 32,
+    "label": "A3-2",
+    "label_end": "A3-2"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.3 Delamination Inspection Guidance",
+    "title": "4.3 Delamination Inspection Guidance",
+    "page": 69,
+    "page_end": 69,
+    "label": "52",
+    "label_end": "52"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Delamination & Debonds",
+    "page": 350,
+    "page_end": 350,
+    "label": "7-13",
+    "label_end": "7-13"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.6 Other NDE Techniques and Tools",
+    "title": "5.6 Other NDE Techniques and Tools",
+    "page": 165,
+    "page_end": 165,
+    "label": "148",
+    "label_end": "148"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.1 Descriptions and Characteristics of Defect Types",
+    "title": "4.1 Descriptions and Characteristics of Defect Types",
+    "page": 33,
+    "page_end": 33,
+    "label": "16",
+    "label_end": "16"
+   }
+  ],
+  "seconds": 60.9,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Are adhesion failures acceptable in bond tests?",
+  "found": true,
+  "points": [
+   {
+    "text": "Adhesion failures are not acceptable in any type of bond test because they show a lack of chemical bonding between the materials.",
+    "quote": "Adhesion failures, which indicate the lack of chemical bonding between substrate and adhesive materials, are considered an unacceptable failure mode in all test types.",
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 4,
+    "page_end": 4,
+    "label": "4",
+    "label_end": "4"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(4)",
+    "title": "Structural Bonding",
+    "page": 6,
+    "page_end": 6,
+    "label": "6",
+    "label_end": "6"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(3)(b)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-95",
+    "title": "5-95. BOND TESTING INSTRUMENTS",
+    "page": 299,
+    "page_end": 299,
+    "label": "5-52",
+    "label_end": "5-52"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-94.h",
+    "title": "h. Inspection Methods",
+    "page": 296,
+    "page_end": 296,
+    "label": "5-49",
+    "label_end": "5-49"
+   }
+  ],
+  "seconds": 32.3,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Which damage detection method is used most in the field?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Visual inspection is the predominant damage detection method used in the field and should be performed under prescribed lighting conditions.",
+    "doc": "AC 20-107B",
+    "section": "10.b(1)(b)",
+    "title": "Damage Detection",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "10.b(1)(b)",
+    "title": "Damage Detection",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 100,
+    "page_end": 100,
+    "label": "83",
+    "label_end": "83"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 103,
+    "page_end": 103,
+    "label": "86",
+    "label_end": "86"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(4)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 17,
+    "page_end": 17,
+    "label": "17",
+    "label_end": "17"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(3)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 16,
+    "page_end": 16,
+    "label": "16",
+    "label_end": "16"
+   }
+  ],
+  "seconds": 43.2,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the difference between repairable damage limits and allowable damage limits?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Repairable damage limits (RDL), which outline the details for damage to structural components that may be repaired based on existing data, must be clearly defined and documented. Allowable damage limits (ADL), which do not require repair, must also be clearly defined and documented.",
+    "doc": "AC 20-107B",
+    "section": "10.c(1)",
+    "title": "Substantiation of Repair",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "10.c",
+    "title": "Substantiation of Repair",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Repairability of Sheet Metal Structure",
+    "page": 252,
+    "page_end": 252,
+    "label": "4-90",
+    "label_end": "4-90"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(2)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 15,
+    "page_end": 15,
+    "label": "15",
+    "label_end": "15"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Damage Repairable by Insertion",
+    "page": 252,
+    "page_end": 252,
+    "label": "4-90",
+    "label_end": "4-90"
+   }
+  ],
+  "seconds": 41.8,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Where should service damage to composite parts be reported?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "It is recommended that service difficulties, damage, and degradation occurring to composite parts in service should be reported back to the original equipment manufacturer (OEM) to aid in continuous updates of damage threat assessments to support future design detail and process improvements.",
+    "doc": "AC 20-107B",
+    "section": "10.b(4)",
+    "title": "Documentation and Reporting",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "10.d",
+    "title": "Damage Detection, Inspection and Repair Competency",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "10.b(3)",
+    "title": "Repair",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(a)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(b)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(c)(v)",
+    "title": "Category 5",
+    "page": 14,
+    "page_end": 14,
+    "label": "14",
+    "label_end": "14"
+   }
+  ],
+  "seconds": 43.8,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Can a proof test to limit load detect weak bonds?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "Performing static proof tests to limit load, which is the second option, may not detect weak bonds requiring environmental exposure and time to degrade bonded joint strength.",
+    "doc": "AC 20-107B",
+    "section": "6.c(3)(b)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "text": "",
+    "quote": "Shear tests do not provide a reliable measure of long-term durability and environmental degradation associated with poor bonding processes (i.e., lack of adhesion).",
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 4,
+    "page_end": 4,
+    "label": "4",
+    "label_end": "4"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(3)(b)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(1)",
+    "title": "Structural Bonding",
+    "page": 4,
+    "page_end": 4,
+    "label": "4",
+    "label_end": "4"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "6.c(3)",
+    "title": "Structural Bonding",
+    "page": 5,
+    "page_end": 5,
+    "label": "5",
+    "label_end": "5"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(4)(b)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 17,
+    "page_end": 17,
+    "label": "17",
+    "label_end": "17"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "7",
+    "title": "Proof of Structure – Static",
+    "page": 7,
+    "page_end": 7,
+    "label": "7",
+    "label_end": "7"
+   }
+  ],
+  "seconds": 47.7,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the minimum BVID dent depth in millimetres?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 100,
+    "page_end": 100,
+    "label": "83",
+    "label_end": "83"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "3.0 NDE Guidance Matrix",
+    "title": "3.0 NDE Guidance Matrix",
+    "page": 29,
+    "page_end": 29,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Patches",
+    "page": 259,
+    "page_end": 259,
+    "label": "4-97",
+    "label_end": "4-97"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Layout & Forming",
+    "page": 220,
+    "page_end": 220,
+    "label": "4-58",
+    "label_end": "4-58"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "7.f",
+    "title": "Proof of Structure – Static",
+    "page": 10,
+    "page_end": 10,
+    "label": "10",
+    "label_end": "10"
+   }
+  ],
+  "seconds": 42.4,
+  "pass": true
+ },
+ {
+  "question": "How many flight hours between composite fuselage inspections?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "11.b(4)",
+    "title": "Fire Protection, Flammability and Thermal Issues",
+    "page": 25,
+    "page_end": 25,
+    "label": "25",
+    "label_end": "25"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "10.d",
+    "title": "Damage Detection, Inspection and Repair Competency",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Damage Requiring Core Replacement & Repair to One or Both Faceplates",
+    "page": 374,
+    "page_end": 374,
+    "label": "7-37",
+    "label_end": "7-37"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "11.b(3)",
+    "title": "Fire Protection, Flammability and Thermal Issues",
+    "page": 25,
+    "page_end": 25,
+    "label": "25",
+    "label_end": "25"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Solid Laminates",
+    "page": 375,
+    "page_end": 375,
+    "label": "7-38",
+    "label_end": "7-38"
+   }
+  ],
+  "seconds": 37.5,
+  "pass": true
+ },
+ {
+  "question": "What impact energy in joules must a composite wing survive?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 20-107B",
+    "section": "8.a(1)(b)",
+    "title": "Damage Tolerance Evaluation",
+    "page": 12,
+    "page_end": 12,
+    "label": "12",
+    "label_end": "12"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "11.a(7)",
+    "title": "Crashworthiness",
+    "page": 23,
+    "page_end": 23,
+    "label": "23",
+    "label_end": "23"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "11.a(2)",
+    "title": "Crashworthiness",
+    "page": 22,
+    "page_end": 22,
+    "label": "22",
+    "label_end": "22"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Combinations of Damages",
+    "page": 350,
+    "page_end": 350,
+    "label": "7-13",
+    "label_end": "7-13"
+   },
+   {
+    "doc": "AC 20-107B",
+    "section": "11.b(2)",
+    "title": "Fire Protection, Flammability and Thermal Issues",
+    "page": 24,
+    "page_end": 24,
+    "label": "24",
+    "label_end": "24"
+   }
+  ],
+  "seconds": 21.4,
+  "pass": true
+ },
+ {
+  "question": "What is the basic principle of thermography in NDI?",
+  "found": true,
+  "points": [
+   {
+    "text": "The basic principle of thermography is to measure or map surface temperature variations.",
+    "quote": "The basic principle of thermal inspection consists of measuring or mapping of surface",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Neutron Radiography",
+    "page": 355,
+    "page_end": 355,
+    "label": "7-18",
+    "label_end": "7-18"
+   },
+   {
+    "text": "Thermography detects flaws by identifying abnormal temperature variations caused by flaws when the part is heated or cooled, and the material's resistance to heat flow makes temperature differences easier to see.",
+    "quote": "Thermography is an NDI technique that uses radiant electromagnetic thermal energy to detect flaws. The presence of a flaw is indicated by an abnormal temperature variant when the item is subjected to normal heating and cooling conditions inherent to the in-service life, and/or when artificially heated or cooled. The greater the material’s resistance to heat flow, the more readily the flow can be identified due to temperature differences caused by the flaw.",
+    "doc": "AC 43.13-1B",
+    "section": "5-120",
+    "title": "5-120. GENERAL",
+    "page": 304,
+    "page_end": 304,
+    "label": "5-57",
+    "label_end": "5-57"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Neutron Radiography",
+    "page": 355,
+    "page_end": 355,
+    "label": "7-18",
+    "label_end": "7-18"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-120",
+    "title": "5-120. GENERAL",
+    "page": 304,
+    "page_end": 304,
+    "label": "5-57",
+    "label_end": "5-57"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1",
+    "title": "NDI Techniques",
+    "page": 20,
+    "page_end": 20,
+    "label": "20",
+    "label_end": "20"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "5.3.5",
+    "title": "NDI Procedures",
+    "page": 8,
+    "page_end": 8,
+    "label": "8",
+    "label_end": "8"
+   }
+  ],
+  "seconds": 37.8,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "How many thermocouples must be placed on a part in an oven cure?",
+  "found": true,
+  "points": [
+   {
+    "text": "At least two thermocouples must be placed on the part in an oven cure.",
+    "quote": "To deal with these differences, at least two thermocouples must be placed on the part and connected to a temperature-sensing device (separate chart recorder, hot bonder, etc.) located outside the oven.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Heat Sources",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   },
+   {
+    "text": "",
+    "quote": "Never use fewer than three thermocouples to monitor a heating cycle.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Thermocouples",
+    "page": 361,
+    "page_end": 361,
+    "label": "7-24",
+    "label_end": "7-24"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Heat Sources",
+    "page": 359,
+    "page_end": 359,
+    "label": "7-22",
+    "label_end": "7-22"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Thermocouples",
+    "page": 361,
+    "page_end": 361,
+    "label": "7-24",
+    "label_end": "7-24"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Elevated Temperature Curing",
+    "page": 369,
+    "page_end": 369,
+    "label": "7-32",
+    "label_end": "7-32"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Elevated Temperature Curing",
+    "page": 369,
+    "page_end": 369,
+    "label": "7-32",
+    "label_end": "7-32"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Thermocouples",
+    "page": 361,
+    "page_end": 361,
+    "label": "7-24",
+    "label_end": "7-24"
+   }
+  ],
+  "seconds": 56.4,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Does a room temperature wet layup repair restore the original strength?",
+  "found": true,
+  "points": [
+   {
+    "text": "A room temperature wet layup repair does not restore the original strength of the component.",
+    "quote": "Room temperature cure wet layup repairs do not restore either the strength or the durability of the original 250 °F or 350 °F cure components",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Room Temperature Curing",
+    "page": 369,
+    "page_end": 369,
+    "label": "7-32",
+    "label_end": "7-32"
+   },
+   {
+    "text": "A room temperature wet layup repair does not restore the strength of the original structure or parts.",
+    "quote": "The disadvantage of room temperature wet layup is that it does not restore the strength and durability of the original structure and parts that were cured at 250 °F or 350 °F during manufacturing",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Types of Layups",
+    "page": 362,
+    "page_end": 362,
+    "label": "7-25",
+    "label_end": "7-25"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Room Temperature Curing",
+    "page": 369,
+    "page_end": 369,
+    "label": "7-32",
+    "label_end": "7-32"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Types of Layups",
+    "page": 362,
+    "page_end": 362,
+    "label": "7-25",
+    "label_end": "7-25"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Saturation Techniques",
+    "page": 366,
+    "page_end": 366,
+    "label": "7-29",
+    "label_end": "7-29"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Damage Requiring Core Replacement & Repair to One or Both Faceplates",
+    "page": 373,
+    "page_end": 373,
+    "label": "7-36",
+    "label_end": "7-36"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Ply Orientation Warp Clock",
+    "page": 366,
+    "page_end": 366,
+    "label": "7-29",
+    "label_end": "7-29"
+   }
+  ],
+  "seconds": 50.1,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Which methods can detect water in a radome?",
+  "found": true,
+  "points": [
+   {
+    "text": "X-ray radiography, infrared thermography, and a radome moisture meter can detect water in a radome.",
+    "quote": "To detect water ingression in radomes, the available NDE techniques include x-ray radiography, infrared thermography, and a radome moisture meter that measures the RF power loss caused by the presence of water.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Radome Repairs",
+    "page": 377,
+    "page_end": 377,
+    "label": "7-40",
+    "label_end": "7-40"
+   },
+   {
+    "text": "A moisture meter can detect water in sandwich honeycomb structures by measuring RF power loss caused by water.",
+    "quote": "A moisture meter can be used to detect water in sandwich honeycomb structures. A moisture meter measures the radio frequency (RF) power loss caused by the presence of water.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Moisture Detector",
+    "page": 355,
+    "page_end": 355,
+    "label": "7-18",
+    "label_end": "7-18"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Radome Repairs",
+    "page": 377,
+    "page_end": 377,
+    "label": "7-40",
+    "label_end": "7-40"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Radome Repairs",
+    "page": 377,
+    "page_end": 377,
+    "label": "7-40",
+    "label_end": "7-40"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Moisture Detector",
+    "page": 355,
+    "page_end": 355,
+    "label": "7-18",
+    "label_end": "7-18"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.7 Techniques Not Suitable for Inspection of CFRP Composites",
+    "title": "5.7 Techniques Not Suitable for Inspection of CFRP Composites",
+    "page": 209,
+    "page_end": 209,
+    "label": "192",
+    "label_end": "192"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.1 Ultrasound",
+    "title": "5.1 Ultrasound",
+    "page": 122,
+    "page_end": 122,
+    "label": "105",
+    "label_end": "105"
+   }
+  ],
+  "seconds": 53.4,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "Why should a waterjet cutter not be used on honeycomb?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "A waterjet cutter cannot be used for honeycomb structure because it introduces water in the part.",
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Cutting Equipment",
+    "page": 389,
+    "page_end": 389,
+    "label": "7-52",
+    "label_end": "7-52"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Cutting Equipment",
+    "page": 389,
+    "page_end": 389,
+    "label": "7-52",
+    "label_end": "7-52"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Countersinking",
+    "page": 388,
+    "page_end": 388,
+    "label": "7-51",
+    "label_end": "7-51"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Cutting Processes & Precautions",
+    "page": 389,
+    "page_end": 389,
+    "label": "7-52",
+    "label_end": "7-52"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Cutting Processes & Precautions",
+    "page": 389,
+    "page_end": 389,
+    "label": "7-52",
+    "label_end": "7-52"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Machining Processes & Equipment",
+    "page": 386,
+    "page_end": 386,
+    "label": "7-49",
+    "label_end": "7-49"
+   }
+  ],
+  "seconds": 42.0,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "How wide must a defect be compared to its depth for thermography to detect it?",
+  "found": true,
+  "points": [
+   {
+    "text": "",
+    "quote": "detection of defects in thermography is limited to defects of width greater than 2 times the depth of the defect.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 82,
+    "page_end": 82,
+    "label": "65",
+    "label_end": "65"
+   },
+   {
+    "text": "A defect must have an aspect ratio greater than one to be detectable by thermography.",
+    "quote": "for a defect to be detectable by SSFT, the ratio of the diameter of the defect to its depth below the surface (also called the aspect ratio) must be greater than one",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 128,
+    "page_end": 128,
+    "label": "111",
+    "label_end": "111"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 127,
+    "page_end": 127,
+    "label": "110",
+    "label_end": "110"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 129,
+    "page_end": 129,
+    "label": "112",
+    "label_end": "112"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 82,
+    "page_end": 82,
+    "label": "65",
+    "label_end": "65"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.5 Fiber Defects Inspection Guidance",
+    "title": "4.5 Fiber Defects Inspection Guidance",
+    "page": 94,
+    "page_end": 94,
+    "label": "77",
+    "label_end": "77"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "3.0 NDE Guidance Matrix",
+    "title": "3.0 NDE Guidance Matrix",
+    "page": 26,
+    "page_end": 26,
+    "label": "9",
+    "label_end": "9"
+   }
+  ],
+  "seconds": 61.4,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What are the limitations of thermography for finding delaminations?",
+  "found": true,
+  "points": [
+   {
+    "text": "It is difficult to determine the width of damage because the image scaling can be adjusted and the data depend on the time after the flash and the depth of the defect.",
+    "quote": "Because the heat transfer equation is a diffusion equation, the extent of the damage (width) is difficult to determine as the scaling in the image can be adjusted and the data are highly dependent on the time after the flash and the depth of the defect.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 129,
+    "page_end": 129,
+    "label": "112",
+    "label_end": "112"
+   }
+  ],
+  "dropped": 2,
+  "sources": [
+   {
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 6,
+    "page_end": 6,
+    "label": "6",
+    "label_end": "6"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.3 Delamination Inspection Guidance",
+    "title": "4.3 Delamination Inspection Guidance",
+    "page": 66,
+    "page_end": 66,
+    "label": "49",
+    "label_end": "49"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 129,
+    "page_end": 129,
+    "label": "112",
+    "label_end": "112"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 130,
+    "page_end": 130,
+    "label": "113",
+    "label_end": "113"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "3.0 NDE Guidance Matrix",
+    "title": "3.0 NDE Guidance Matrix",
+    "page": 26,
+    "page_end": 26,
+    "label": "9",
+    "label_end": "9"
+   }
+  ],
+  "seconds": 80.8,
+  "cited_ok": false,
+  "fact_ok": false,
+  "pass": false
+ },
+ {
+  "question": "Which inspection technique is most promising for complex additively manufactured parts?",
+  "found": true,
+  "points": [
+   {
+    "text": "X-ray CT is the most promising inspection technique for complex additively manufactured parts.",
+    "quote": "The most promising technique for complex geometry parts appears to be x-ray CT.",
+    "doc": "NASA TM-2014-218560",
+    "section": "Complex Geometry",
+    "title": "Complex Geometry",
+    "page": 35,
+    "page_end": 35,
+    "label": "35",
+    "label_end": "35"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA TM-2014-218560",
+    "section": "Complex Geometry",
+    "title": "Complex Geometry",
+    "page": 35,
+    "page_end": 35,
+    "label": "35",
+    "label_end": "35"
+   },
+   {
+    "doc": "NASA TM-2014-218560",
+    "section": "1.1 Background and Scope",
+    "title": "1.1 Background and Scope",
+    "page": 12,
+    "page_end": 12,
+    "label": "1",
+    "label_end": "1"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.6 Other NDE Techniques and Tools",
+    "title": "5.6 Other NDE Techniques and Tools",
+    "page": 177,
+    "page_end": 177,
+    "label": "160",
+    "label_end": "160"
+   },
+   {
+    "doc": "NASA TM-2014-218560",
+    "section": "Inspection Procedures",
+    "title": "Inspection Procedures",
+    "page": 36,
+    "page_end": 36,
+    "label": "25",
+    "label_end": "25"
+   },
+   {
+    "doc": "NASA TM-2014-218560",
+    "section": "Critical Defects",
+    "title": "Critical Defects",
+    "page": 35,
+    "page_end": 35,
+    "label": "35",
+    "label_end": "35"
+   }
+  ],
+  "seconds": 37.6,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What factors affect the detectability of flaws with thermography?",
+  "found": true,
+  "points": [
+   {
+    "text": "The detectability of flaws with thermography is affected by the size and depth of the flaw, local emissivity, environmental stability, material thermal conductivity and diffusivity, heating cycle, and detector resolution.",
+    "quote": "Several factors have a significant effect on the detectability of thermography including size and depth of the flaw, local emissivity, environmental stability, material thermal conductivity and diffusivity, heating cycle, detector resolution, etc.",
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 7,
+    "page_end": 7,
+    "label": "7",
+    "label_end": "7"
+   },
+   {
+    "text": "The location of a flaw within the composite thickness affects when it appears in thermography, with deeper flaws appearing later after the heat pulse.",
+    "quote": "Depending on the FOD material and its location within the thickness of the composite, different inclusions will appear at different times after the heat pulse—the deeper the defect the later in time it will appear.",
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 82,
+    "page_end": 82,
+    "label": "65",
+    "label_end": "65"
+   },
+   {
+    "text": "A flaw must have an aspect ratio greater than one (diameter to depth) to be detectable by thermography.",
+    "quote": "For a defect to be detectable by SSFT, the ratio of the diameter of the defect to its depth below the surface (also called the aspect ratio) must be greater than one",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 128,
+    "page_end": 128,
+    "label": "111",
+    "label_end": "111"
+   },
+   {
+    "text": "The type, size, and severity of a flaw influence its detectability in thermography.",
+    "quote": "Other considerations such as flaw type (porosity, disbonding, delamination, or impact damage, etc.), size, and severity also play a role.",
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 128,
+    "page_end": 128,
+    "label": "111",
+    "label_end": "111"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 7,
+    "page_end": 7,
+    "label": "7",
+    "label_end": "7"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.4 FOD and Inclusions Inspection Guidance",
+    "title": "4.4 FOD and Inclusions Inspection Guidance",
+    "page": 82,
+    "page_end": 82,
+    "label": "65",
+    "label_end": "65"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-120",
+    "title": "5-120. GENERAL",
+    "page": 304,
+    "page_end": 304,
+    "label": "5-57",
+    "label_end": "5-57"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 127,
+    "page_end": 127,
+    "label": "110",
+    "label_end": "110"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.3 Delamination Inspection Guidance",
+    "title": "4.3 Delamination Inspection Guidance",
+    "page": 70,
+    "page_end": 70,
+    "label": "53",
+    "label_end": "53"
+   }
+  ],
+  "seconds": 82.6,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the primary advantage of infrared thermography as an NDE tool?",
+  "found": true,
+  "points": [
+   {
+    "text": "The main benefit of infrared thermography is that it can inspect large areas in one go.",
+    "quote": "The primary advantage of using IRT as a NDE tool for assessing the structural quality is that large regions can be covered in a single operation, or pass.",
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 6,
+    "page_end": 6,
+    "label": "6",
+    "label_end": "6"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "NASA CR-1999-208189",
+    "section": "1.0 INTRODUCTION",
+    "title": "1.0 INTRODUCTION",
+    "page": 6,
+    "page_end": 6,
+    "label": "6",
+    "label_end": "6"
+   },
+   {
+    "doc": "AC 43-214A",
+    "section": "10.1.6",
+    "title": "Infrared Thermography",
+    "page": 21,
+    "page_end": 21,
+    "label": "21",
+    "label_end": "21"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "4.2 Porosity Inspection Guidance",
+    "title": "4.2 Porosity Inspection Guidance",
+    "page": 59,
+    "page_end": 59,
+    "label": "42",
+    "label_end": "42"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 133,
+    "page_end": 133,
+    "label": "116",
+    "label_end": "116"
+   },
+   {
+    "doc": "NASA TM-2020-220568",
+    "section": "5.2 Thermography Introduction",
+    "title": "5.2 Thermography Introduction",
+    "page": 133,
+    "page_end": 133,
+    "label": "116",
+    "label_end": "116"
+   }
+  ],
+  "seconds": 57.9,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What flaws can eddy current inspection detect?",
+  "found": true,
+  "points": [
+   {
+    "text": "Eddy current inspection can detect surface cracks, pits, subsurface cracks, corrosion on inner surfaces, and the alloy and heat-treat condition of the material.",
+    "quote": "Eddy current is used to detect surface cracks, pits, subsurface cracks, corrosion on inner surfaces, and to determine alloy and heat-treat condition.",
+    "doc": "AC 43.13-1B",
+    "section": "5-25",
+    "title": "5-25. EDDY CURRENT INSPECTION",
+    "page": 261,
+    "page_end": 261,
+    "label": "5-14",
+    "label_end": "5-14"
+   }
+  ],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-25",
+    "title": "5-25. EDDY CURRENT INSPECTION",
+    "page": 261,
+    "page_end": 261,
+    "label": "5-14",
+    "label_end": "5-14"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-31",
+    "title": "5-31. ESTABLISHING EDDY CURRENT INSPECTION PROCEDURES",
+    "page": 265,
+    "page_end": 265,
+    "label": "5-18",
+    "label_end": "5-18"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-27",
+    "title": "5-27. FIELD APPLICATION OF EDDY CURRENT INSPECTION",
+    "page": 263,
+    "page_end": 263,
+    "label": "5-16",
+    "label_end": "5-16"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-30",
+    "title": "5-30. CORROSION INSPECTION",
+    "page": 265,
+    "page_end": 265,
+    "label": "5-18",
+    "label_end": "5-18"
+   },
+   {
+    "doc": "AC 43.13-1B",
+    "section": "5-25.b(2)",
+    "title": "(2) Figure 5-5 shows typical impedance plane display and meter display instrumen",
+    "page": 261,
+    "page_end": 261,
+    "label": "5-14",
+    "label_end": "5-14"
+   }
+  ],
+  "seconds": 31.1,
+  "cited_ok": true,
+  "fact_ok": true,
+  "pass": true
+ },
+ {
+  "question": "What is the cure pressure for a PEEK 3D-printed turbine blade?",
+  "found": false,
+  "points": [],
+  "dropped": 0,
+  "sources": [
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Elevated Temperature Curing",
+    "page": 369,
+    "page_end": 369,
+    "label": "7-32",
+    "label_end": "7-32"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Elevated Temperature Curing",
+    "page": 370,
+    "page_end": 370,
+    "label": "7-33",
+    "label_end": "7-33"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Damage Requiring Core Replacement & Repair to One or Both Faceplates",
+    "page": 373,
+    "page_end": 373,
+    "label": "7-36",
+    "label_end": "7-36"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Curing of Composite Materials",
+    "page": 368,
+    "page_end": 368,
+    "label": "7-31",
+    "label_end": "7-31"
+   },
+   {
+    "doc": "FAA-H-8083-31B",
+    "section": "",
+    "title": "Heat Press Forming",
+    "page": 361,
+    "page_end": 361,
+    "label": "7-24",
+    "label_end": "7-24"
+   }
+  ],
+  "seconds": 32.9,
+  "pass": true
+ }
+]

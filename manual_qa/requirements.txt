@@ -1,0 +1,7 @@
+numpy
+pypdf
+flask
+pillow
+scipy
+matplotlib
+pymupdf
