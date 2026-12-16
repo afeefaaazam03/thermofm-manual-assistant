@@ -1,4 +1,4 @@
-# ThermoFM manual assistant (KU RIG-2026, Task 3.1 prototype)
+# ThermoFM manual assistant (Task 3.1 prototype)
 
 - `manual_qa/`: answers questions from aircraft inspection manuals with the page, highlights the quote, and checks pictures for damage. See `manual_qa/README.md`.
 - `colab/cfrp_train.ipynb`: trains a CFRP defect model on Google Colab with the open dataset https://doi.org/10.5281/zenodo.5426793 (CC BY 4.0, Pedrayes and Usamentiaga).
