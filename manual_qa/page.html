@@ -1,43 +1,89 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Manual assistant</title>
+<title>ThermoFM Inspection Assistant</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:#17242c;background:#f3f5f5;display:grid;grid-template-columns:minmax(340px,5fr) 6fr;height:100vh}
-main{padding:28px 32px;overflow:auto}h1{font-size:22px;margin:0}h2{font-size:17px;margin:22px 0 6px}.sub{margin:4px 0 20px;padding:0;list-style:none;color:#52636d}
-form{display:flex;gap:8px}input[type=text]{flex:1;min-width:0;font:inherit;padding:10px 12px;border:1px solid #93a3ab;border-radius:6px;background:#fff}
-button,.pick{font:inherit;cursor:pointer;border-radius:6px;border:1px solid #0b5563;background:#0b5563;color:#fff;padding:10px 18px}button:disabled{opacity:.55;cursor:default}
-.pick{display:block;margin-top:10px;background:#fff;color:#0b5563;border-style:dashed;text-align:center}.pick.over{background:#e3eef0}.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within{outline:3px solid #e09a2b;outline-offset:2px}
-fieldset{border:0;margin:18px 0 0;padding:0}legend{padding:0;margin-bottom:4px}fieldset label{margin-right:20px}fieldset input{width:17px;height:17px;vertical-align:-3px}.box.thin{border-width:1px;outline-width:1px}.box.thin>*{position:absolute;left:100%;bottom:100%;top:auto;right:auto;font-size:10px;line-height:1.2;padding:0 2px;min-width:0;width:auto;height:auto}
+:root{--ink:#13232c;--muted:#5a6a74;--line:#dfe5e8;--bg:#f3f5f6;--card:#fff;--brand:#0b5563;--brand-2:#0d6d7e;--brand-soft:#e5f0f2;--accent:#e9a93a;--top:#0b2a34}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font:15px/1.55 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",sans-serif;color:var(--ink);background:var(--bg);display:grid;grid-template-columns:minmax(380px,5fr) 6fr;grid-template-rows:auto minmax(0,1fr)}
+.top{grid-column:1/-1;display:flex;align-items:center;gap:12px;padding:11px 24px;background:var(--top);color:#fff}
+.top svg{flex:none}.top .name{font-weight:650;font-size:16px;letter-spacing:.1px}.top .sub{font-size:12.5px;opacity:.72}
+.top .tag{margin-left:auto;font-size:12px;border:1px solid rgba(255,255,255,.32);border-radius:99px;padding:3px 11px;white-space:nowrap;opacity:.9}
+main{overflow:auto;padding:20px 24px 40px;display:flex;flex-direction:column;gap:16px}
+.card,#seen:not(:empty),#out:not(:empty){background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;box-shadow:0 1px 2px rgba(11,42,52,.05)}
+.card h2{font-size:15px;margin:0 0 12px;display:flex;align-items:center;gap:9px}
+.card h2 .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-size:12px;font-weight:700}
+#seen h2,#out h2{font-size:15.5px;margin:4px 0 10px}
+form{display:flex;gap:8px}
+input[type=text],select{flex:1;min-width:0;width:100%;font:inherit;padding:10px 12px;border:1px solid #c5d0d5;border-radius:8px;background:#fff;color:var(--ink)}
+input[type=text]:focus,select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(11,85,99,.15)}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--brand);background:var(--brand);color:#fff;padding:9px 18px;font-weight:600}
+button:hover{background:var(--brand-2)}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.try{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.try button{background:var(--brand-soft);color:var(--brand);border:0;border-radius:99px;padding:6px 13px;font-size:13.5px;font-weight:500;text-align:left}
+.try button:hover{background:#d4e7eb}
+fieldset{border:0;margin:0 0 12px;padding:3px;display:inline-flex;background:#eef2f3;border-radius:9px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+fieldset label{position:relative;cursor:pointer}
+fieldset input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+fieldset span{display:block;padding:6px 16px;border-radius:7px;font-size:14px;color:var(--muted)}
+fieldset input:checked+span{background:#fff;color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+fieldset input:focus-visible+span{outline:3px solid var(--accent)}
+.pick{display:flex;flex-direction:column;align-items:center;gap:2px;padding:22px 16px;border:1.5px dashed #b7c6cc;border-radius:10px;background:#fafcfc;color:var(--muted);text-align:center;cursor:pointer;font-size:13.5px}
+.pick b{color:var(--brand);font-size:15px}.pick:hover,.pick.over{border-color:var(--brand);background:var(--brand-soft)}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within{outline:3px solid var(--accent);outline-offset:2px}
 .busy .pick{opacity:.55;pointer-events:none}
-.try{margin:12px 0 0;padding:0;list-style:none}.try button{background:none;color:#0b5563;border:0;padding:3px 0;text-align:left;text-decoration:underline}
-:focus-visible{outline:3px solid #e09a2b;outline-offset:2px}#seen,#out{margin-top:20px}
-.shot{position:relative;display:inline-block;max-width:100%}.shot img{display:block;max-width:100%;max-height:300px;border-radius:4px}
-.box{position:absolute;border:3px solid #fff;outline:2px solid #c2261b;pointer-events:none}.box b{position:absolute;left:0;top:0;background:#c2261b;color:#fff;font-size:13px;line-height:1;padding:3px 5px}
-.sign{display:flex;gap:9px;margin:10px 0;align-items:flex-start}.sign input{width:18px;height:18px;margin:3px 0 0;flex:none}
-.point{border-top:1px solid #cbd4d8;padding:14px 0}.point p{margin:0 0 6px}.point .plain{margin:0 0 8px;color:#52636d;font-size:14.5px}
-.cite{padding:3px 10px;font-size:14px;background:#fff;color:#0b5563;text-align:left}.note{color:#52636d;font-size:14px}
-iframe{width:100%;height:100%;border:0;border-left:1px solid #cbd4d8;background:#fff}
-@media(max-width:800px){body{display:block;height:auto}main{padding:20px 16px}iframe{height:80vh}}
+.shot{position:relative;display:inline-block;max-width:100%;margin-bottom:6px}.shot img{display:block;max-width:100%;max-height:320px;border-radius:8px}
+.box{position:absolute;border:3px solid #fff;outline:2px solid #d0342c;pointer-events:none}.box b{position:absolute;left:0;top:0;background:#d0342c;color:#fff;font-size:12px;line-height:1;padding:3px 5px}
+.box.thin{border-width:1px;outline-width:1px}.box.thin>*{position:absolute;left:100%;bottom:100%;top:auto;right:auto;font-size:10px;padding:1px 3px}
+.sign{display:flex;gap:9px;margin:8px 0;align-items:flex-start}.sign input{width:17px;height:17px;margin:3px 0 0;flex:none;accent-color:var(--brand)}
+.point{padding:14px 0;border-top:1px solid var(--line)}.point:first-of-type{border-top:0;padding-top:4px}
+.point>p:first-child{margin:0 0 8px;padding-left:12px;border-left:3px solid var(--accent);font-size:15px}
+.point .plain{margin:0 0 10px;color:var(--muted);font-size:14px}
+.cite{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;font-size:13px;font-weight:500;background:#fff;color:var(--brand);border:1px solid #c9d8dd;border-radius:99px;text-align:left}
+.cite::before{content:"";width:10px;height:12px;border:1.5px solid currentColor;border-radius:2px;flex:none}
+.cite:hover{background:var(--brand-soft);border-color:var(--brand)}
+.note{color:var(--muted);font-size:13.5px}
+.wait::before{content:"";display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-2px;border:2px solid var(--brand-soft);border-top-color:var(--brand);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.docs summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--muted)}
+.docs ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:13.5px}
+.banner{background:#fff7e6;border:1px solid #f0d49a;border-radius:10px;padding:10px 14px;font-size:13.5px}
+.ex{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.ex button{padding:0;border:1px solid var(--line);background:#fff;border-radius:7px;overflow:hidden}
+.ex button:hover{border-color:var(--brand)}.ex img{display:block;width:64px;height:48px;object-fit:cover}
+.or{margin:10px 0 6px;font-size:12.5px;color:var(--muted)}
+.viewer{display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--line);background:#e8edef}
+.vbar{padding:10px 18px;background:#fff;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}.vbar b{color:var(--ink);font-weight:600}
+.viewer iframe{flex:1;width:100%;border:0;background:#fff}
+.viewer iframe:not([src]){display:none}.empty{flex:1;display:grid;place-items:center;padding:24px;color:var(--muted);text-align:center;font-size:14px}.viewer:has(iframe[src]) .empty{display:none}
+@media(max-width:860px){body{display:block;height:auto}main{padding:16px}.top .tag{display:none}.viewer{height:85vh}}
 </style>
-<main><h1>Manual assistant</h1><ul class="sub" id="docs"></ul>
-<form id="f"><input type="text" id="q" aria-label="Your question" placeholder="Ask about the manuals" maxlength="500"><button id="go">Ask</button></form>
-<fieldset id="kind"><legend>Or check a picture. What kind is it?</legend><label><input type="radio" name="kind" value="heat" checked> Heat map</label><label><input type="radio" name="kind" value="photo"> Photo</label></fieldset>
-<label class="pick" id="pick"><input type="file" id="file" accept="image/*,.tif,.tiff">Choose the picture, drop it here, or paste it</label>
-<ul class="try" id="try"><li><button>When is the tap test not reliable?</button><li><button>What is Category 2 damage?</button></ul>
-<div id="seen" aria-live="polite"></div><div id="out" aria-live="polite"></div></main>
-<iframe id="pdf" title="Manual"></iframe>
+<header class="top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="7" fill="#123f4c"/><circle cx="15" cy="15" r="9" fill="none" stroke="#e9a93a" stroke-width="2" opacity=".45"/><circle cx="15" cy="15" r="5.5" fill="none" stroke="#e9a93a" stroke-width="2" opacity=".75"/><circle cx="15" cy="15" r="2.4" fill="#e9a93a"/></svg><div><div class="name">ThermoFM Inspection Assistant</div><div class="sub">Composite damage checks and manual guidance with page citations</div></div><span class="tag">Research prototype · runs offline</span></header>
+<main>
+<section class="card"><h2><span class="n">1</span>Ask the manuals</h2>
+<form id="f"><input type="text" id="q" aria-label="Your question" placeholder="For example: how is hidden impact damage found?" maxlength="500"><button id="go">Ask</button></form>
+<ul class="try" id="try"><li><button>When is the tap test not reliable?</button><li><button>What is Category 2 damage?</button><li><button>What can thermography detect?</button></ul></section>
+<section class="card"><h2><span class="n">2</span>Check a picture</h2>
+<fieldset id="kind"><legend class="vh">What kind of picture is it?</legend><label><input type="radio" name="kind" value="heat" checked><span>Heat map</span></label><label><input type="radio" name="kind" value="photo"><span>Photo</span></label></fieldset>
+<label class="pick" id="pick"><input type="file" id="file" accept="image/*,.tif,.tiff"><b>Choose a picture</b><span>or drop it here, or paste it · JPG, PNG or TIFF</span></label></section>
+<div id="seen" aria-live="polite"></div><div id="out" aria-live="polite"></div>
+<details class="card docs"><summary>Manuals searched</summary><ul id="docs"></ul></details>
+</main>
+<section class="viewer" aria-label="Manual page"><div class="vbar">Manual page · <b id="vt">none open</b></div><div class="empty"><p>Choose a question or check a picture.<br>The manual page opens here, with the quote marked in yellow.</p></div><iframe id="pdf" title="Manual page"></iframe></section>
 <script>
 const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
 let busy=false,url
-function show(doc,p,quote,end){const n=$('pdf').cloneNode();n.src='/manual/'+encodeURIComponent(doc)+'.pdf?p='+p+(quote?'&end='+end+'&quote='+encodeURIComponent(quote):'')+'#page='+p+'&navpanes=0&view=FitH';$('pdf').replaceWith(n)}
+function show(doc,p,quote,end){const n=$('pdf').cloneNode();n.src='/manual/'+encodeURIComponent(doc)+'.pdf?p='+p+(quote?'&end='+end+'&quote='+encodeURIComponent(quote):'')+'#page='+p+'&navpanes=0&view=FitH';$('pdf').replaceWith(n);$('vt').textContent=doc+', PDF page '+p}
 function cite(c){const b=el('button','cite',c.doc+(c.section?', section '+c.section:'')+', page '+c.label+(c.page_end!=c.page?' to '+c.label_end:'')+(c.label!=c.page?' (PDF page '+c.page+')':''));b.onclick=()=>{show(c.doc,c.page,c.quote,c.page_end);if(innerWidth<=800)$('pdf').scrollIntoView()};return b}
 fetch('/docs').then(r=>r.json()).then(d=>{for(const n in d)$('docs').append(el('li','',n+': '+d[n]));show(Object.keys(d)[0],1)})
 // Run one slow request, with a running clock in `box`. Returns the reply, or null after showing the error.
-async function wait(box,label,path,opts){busy=true;document.body.classList.add('busy');$('go').disabled=true;const t=Date.now(),w=el('p','note'),tick=()=>w.textContent=label+' '+Math.round((Date.now()-t)/1000)+' s';
+async function wait(box,label,path,opts){busy=true;document.body.classList.add('busy');$('go').disabled=true;const t=Date.now(),w=el('p','note wait'),tick=()=>w.textContent=label+' '+Math.round((Date.now()-t)/1000)+' s';
  box.replaceChildren(w);tick();const h=setInterval(tick,1000);let a
  try{a=await(await fetch(path,{method:'POST',...opts})).json()}catch{a={error:'Could not reach the assistant. Check that its window is still open.'}}
  clearInterval(h);busy=false;document.body.classList.remove('busy');$('go').disabled=false;box.replaceChildren();if(a.error){box.append(el('p','',a.error));return null}return a}
 const json=o=>({headers:{'Content-Type':'application/json'},body:JSON.stringify(o)})
 function answer(a){const o=$('out');if(!a)return
+ setTimeout(()=>{if(!$('seen').children.length)o.scrollIntoView({behavior:'smooth',block:'start'})});
  if(a.found){for(const p of a.points){const d=el('div','point');d.append(el('p','','“'+p.quote+'”'));if(p.text)d.append(el('p','plain','In plain words (AI): '+p.text));d.append(cite(p));o.append(d)}
   show(a.points[0].doc,a.points[0].page,a.points[0].quote,a.points[0].page_end);o.append(el('p','note','Each quote was matched to the manual text and is marked yellow on the page. Read the cited page before you act on it.'))}
  else{o.append(el('p','','Not found in these manuals.'),el('p','note','Closest sections, which may not answer it:'));for(const s of a.sources.slice(0,3)){const d=el('p');d.append(cite(s),s.section?' '+s.title:'');o.append(d)}}}
@@ -46,7 +92,7 @@ async function guide(){const signs=[...$('seen').querySelectorAll('input:checked
  answer(await wait($('out'),'Finding this damage in the manuals, about a minute…','/guide',json({signs})))}
 async function check(file){if(!file||busy)return;const s=$('seen');$('out').replaceChildren();const form=new FormData();form.append('picture',file);form.append('kind',document.querySelector('[name=kind]:checked').value)
  const a=await wait(s,'Looking at the picture, photos can take a minute or two…','/look',{body:form});if(!a)return
- if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(file);const shot=el('div','shot'),im=el('img');im.alt='Your picture';im.onerror=()=>shot.remove();im.src=url;shot.append(im);s.append(shot,el('p','note',a.measured?'Spots are measured from the picture. Crop out any colour bar or text first, or it will be counted as spots.':'AI sees: '+a.subject+' ('+a.image_type+')'))
+ if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(file);const shot=el('div','shot'),im=el('img');im.alt='Your picture';im.onerror=()=>shot.remove();im.src=url;shot.append(im);setTimeout(()=>s.scrollIntoView({behavior:'smooth',block:'start'}));s.append(shot,el('p','note',a.measured?'Spots are measured from the picture. Crop out any colour bar or text first, or it will be counted as spots.':'AI sees: '+a.subject+' ('+a.image_type+')'))
  if(!a.is_part){s.append(el('p','','This does not look like an aircraft or composite part, so I did not search the manuals.'));return}
  if(!a.findings.length){s.append(el('p','',(a.measured?'No hot or cold spots found.':'No damage seen.')+' This is not proof that the part is sound: small or hidden damage can be missed.'));return}
  s.append(el('h2','',a.measured?'Spots measured in the heat map':'What the AI thinks it sees'),el('p','note',a.measured?'':'It is often wrong on photos. Check each one against your picture.'))
