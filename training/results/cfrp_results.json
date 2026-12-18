@@ -1,0 +1,945 @@
+{
+ "summary": {
+  "Spot finder (rules), uncropped": {
+   "all 36 scans": {
+    "found": 261,
+    "defects": 432,
+    "wrong": 104,
+    "overlap": 0.248
+   },
+   "4 scans used before": {
+    "found": 31,
+    "defects": 48,
+    "wrong": 15,
+    "overlap": 0.265
+   }
+  },
+  "U-Net, one picture": {
+   "all 36 scans": {
+    "found": 377,
+    "defects": 432,
+    "wrong": 166,
+    "overlap": 0.485
+   },
+   "4 scans used before": {
+    "found": 42,
+    "defects": 48,
+    "wrong": 13,
+    "overlap": 0.52
+   }
+  },
+  "U-Net, ten layers": {
+   "all 36 scans": {
+    "found": 418,
+    "defects": 432,
+    "wrong": 42,
+    "overlap": 0.646
+   },
+   "4 scans used before": {
+    "found": 46,
+    "defects": 48,
+    "wrong": 0,
+    "overlap": 0.696
+   }
+  }
+ },
+ "colab_2026-12-14": {
+  "U-Net, one picture": {
+   "4": [
+    42,
+    13
+   ],
+   "36": [
+    379,
+    158,
+    0.48
+   ]
+  },
+  "U-Net, ten layers": {
+   "4": [
+    46,
+    3
+   ],
+   "36": [
+    416,
+    41,
+    0.65
+   ]
+  },
+  "Spot finder (rules), uncropped": {
+   "4": [
+    31,
+    12
+   ],
+   "36": null
+  }
+ },
+ "rows": [
+  {
+   "mode": "ONE",
+   "angle": 0,
+   "found": 11,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.516805774870291
+  },
+  {
+   "mode": "ONE",
+   "angle": 10,
+   "found": 10,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.4417496751840624
+  },
+  {
+   "mode": "ONE",
+   "angle": 20,
+   "found": 10,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.5582872928176795
+  },
+  {
+   "mode": "ONE",
+   "angle": 30,
+   "found": 10,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.5758480325644505
+  },
+  {
+   "mode": "ONE",
+   "angle": 40,
+   "found": 10,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.5206391478029294
+  },
+  {
+   "mode": "ONE",
+   "angle": 50,
+   "found": 10,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.46885329265191966
+  },
+  {
+   "mode": "ONE",
+   "angle": 60,
+   "found": 11,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.45840992647058826
+  },
+  {
+   "mode": "ONE",
+   "angle": 70,
+   "found": 11,
+   "defects": 12,
+   "wrong": 7,
+   "overlap": 0.548854041013269
+  },
+  {
+   "mode": "ONE",
+   "angle": 80,
+   "found": 10,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.5521185339225371
+  },
+  {
+   "mode": "ONE",
+   "angle": 90,
+   "found": 11,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.4560514519586825
+  },
+  {
+   "mode": "ONE",
+   "angle": 100,
+   "found": 10,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.5307984790874525
+  },
+  {
+   "mode": "ONE",
+   "angle": 110,
+   "found": 11,
+   "defects": 12,
+   "wrong": 8,
+   "overlap": 0.499439838673538
+  },
+  {
+   "mode": "ONE",
+   "angle": 120,
+   "found": 11,
+   "defects": 12,
+   "wrong": 8,
+   "overlap": 0.5106132075471698
+  },
+  {
+   "mode": "ONE",
+   "angle": 130,
+   "found": 12,
+   "defects": 12,
+   "wrong": 8,
+   "overlap": 0.47990105132962274
+  },
+  {
+   "mode": "ONE",
+   "angle": 140,
+   "found": 11,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.5701078582434514
+  },
+  {
+   "mode": "ONE",
+   "angle": 150,
+   "found": 11,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.5217288615965989
+  },
+  {
+   "mode": "ONE",
+   "angle": 160,
+   "found": 10,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.49634002361275087
+  },
+  {
+   "mode": "ONE",
+   "angle": 170,
+   "found": 11,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.46615786302470374
+  },
+  {
+   "mode": "ONE",
+   "angle": 180,
+   "found": 10,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.5372663267783443
+  },
+  {
+   "mode": "ONE",
+   "angle": 190,
+   "found": 10,
+   "defects": 12,
+   "wrong": 6,
+   "overlap": 0.48266485384092456
+  },
+  {
+   "mode": "ONE",
+   "angle": 200,
+   "found": 10,
+   "defects": 12,
+   "wrong": 7,
+   "overlap": 0.3581103402708953
+  },
+  {
+   "mode": "ONE",
+   "angle": 210,
+   "found": 10,
+   "defects": 12,
+   "wrong": 6,
+   "overlap": 0.44899257688229055
+  },
+  {
+   "mode": "ONE",
+   "angle": 220,
+   "found": 11,
+   "defects": 12,
+   "wrong": 8,
+   "overlap": 0.4506294256490952
+  },
+  {
+   "mode": "ONE",
+   "angle": 230,
+   "found": 10,
+   "defects": 12,
+   "wrong": 9,
+   "overlap": 0.4667375132837407
+  },
+  {
+   "mode": "ONE",
+   "angle": 240,
+   "found": 10,
+   "defects": 12,
+   "wrong": 7,
+   "overlap": 0.39540182270091134
+  },
+  {
+   "mode": "ONE",
+   "angle": 250,
+   "found": 10,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.4990525817148271
+  },
+  {
+   "mode": "ONE",
+   "angle": 260,
+   "found": 11,
+   "defects": 12,
+   "wrong": 8,
+   "overlap": 0.43687080536912754
+  },
+  {
+   "mode": "ONE",
+   "angle": 270,
+   "found": 10,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.5690834473324213
+  },
+  {
+   "mode": "ONE",
+   "angle": 280,
+   "found": 11,
+   "defects": 12,
+   "wrong": 6,
+   "overlap": 0.4173510212676353
+  },
+  {
+   "mode": "ONE",
+   "angle": 290,
+   "found": 10,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.4511082138200782
+  },
+  {
+   "mode": "ONE",
+   "angle": 300,
+   "found": 11,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.500568052715292
+  },
+  {
+   "mode": "ONE",
+   "angle": 310,
+   "found": 11,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.6241682193239286
+  },
+  {
+   "mode": "ONE",
+   "angle": 320,
+   "found": 11,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.426448087431694
+  },
+  {
+   "mode": "ONE",
+   "angle": 330,
+   "found": 10,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.38795635753252206
+  },
+  {
+   "mode": "ONE",
+   "angle": 340,
+   "found": 10,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.4067373674360574
+  },
+  {
+   "mode": "ONE",
+   "angle": 350,
+   "found": 10,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.41494690442797033
+  },
+  {
+   "mode": "ALL",
+   "angle": 0,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.7301864801864801
+  },
+  {
+   "mode": "ALL",
+   "angle": 10,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6938610662358643
+  },
+  {
+   "mode": "ALL",
+   "angle": 20,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6891016615038017
+  },
+  {
+   "mode": "ALL",
+   "angle": 30,
+   "found": 9,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.5943185445260134
+  },
+  {
+   "mode": "ALL",
+   "angle": 40,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.6578718469121484
+  },
+  {
+   "mode": "ALL",
+   "angle": 50,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.5582914572864321
+  },
+  {
+   "mode": "ALL",
+   "angle": 60,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.5662285136501517
+  },
+  {
+   "mode": "ALL",
+   "angle": 70,
+   "found": 11,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6584821428571429
+  },
+  {
+   "mode": "ALL",
+   "angle": 80,
+   "found": 11,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.5664267015706806
+  },
+  {
+   "mode": "ALL",
+   "angle": 90,
+   "found": 10,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6012606193477665
+  },
+  {
+   "mode": "ALL",
+   "angle": 100,
+   "found": 11,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6009139375476009
+  },
+  {
+   "mode": "ALL",
+   "angle": 110,
+   "found": 11,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.6970128022759602
+  },
+  {
+   "mode": "ALL",
+   "angle": 120,
+   "found": 12,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.6751229614289412
+  },
+  {
+   "mode": "ALL",
+   "angle": 130,
+   "found": 12,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.6236766121270453
+  },
+  {
+   "mode": "ALL",
+   "angle": 140,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6549234767542593
+  },
+  {
+   "mode": "ALL",
+   "angle": 150,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6756988020536223
+  },
+  {
+   "mode": "ALL",
+   "angle": 160,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.7399942412899511
+  },
+  {
+   "mode": "ALL",
+   "angle": 170,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.7279390208150103
+  },
+  {
+   "mode": "ALL",
+   "angle": 180,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.7518667432510052
+  },
+  {
+   "mode": "ALL",
+   "angle": 190,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.709954233409611
+  },
+  {
+   "mode": "ALL",
+   "angle": 200,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.6369827134625459
+  },
+  {
+   "mode": "ALL",
+   "angle": 210,
+   "found": 12,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.6507936507936508
+  },
+  {
+   "mode": "ALL",
+   "angle": 220,
+   "found": 12,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.6879014989293362
+  },
+  {
+   "mode": "ALL",
+   "angle": 230,
+   "found": 12,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.652884377321119
+  },
+  {
+   "mode": "ALL",
+   "angle": 240,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.5295415543025251
+  },
+  {
+   "mode": "ALL",
+   "angle": 250,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.6512793458190451
+  },
+  {
+   "mode": "ALL",
+   "angle": 260,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6516007532956686
+  },
+  {
+   "mode": "ALL",
+   "angle": 270,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.7022346368715083
+  },
+  {
+   "mode": "ALL",
+   "angle": 280,
+   "found": 12,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.5597501357957632
+  },
+  {
+   "mode": "ALL",
+   "angle": 290,
+   "found": 12,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.7053620784964069
+  },
+  {
+   "mode": "ALL",
+   "angle": 300,
+   "found": 12,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.6574923547400612
+  },
+  {
+   "mode": "ALL",
+   "angle": 310,
+   "found": 10,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.6214642262895175
+  },
+  {
+   "mode": "ALL",
+   "angle": 320,
+   "found": 11,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.5283551449833205
+  },
+  {
+   "mode": "ALL",
+   "angle": 330,
+   "found": 12,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.5754947140146381
+  },
+  {
+   "mode": "ALL",
+   "angle": 340,
+   "found": 12,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.6274252753015207
+  },
+  {
+   "mode": "ALL",
+   "angle": 350,
+   "found": 10,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.640926640926641
+  },
+  {
+   "mode": "RULES",
+   "angle": 0,
+   "found": 8,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.2877020667075916
+  },
+  {
+   "mode": "RULES",
+   "angle": 10,
+   "found": 8,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.2618400621118012
+  },
+  {
+   "mode": "RULES",
+   "angle": 20,
+   "found": 7,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.31761407086413457
+  },
+  {
+   "mode": "RULES",
+   "angle": 30,
+   "found": 9,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.30974025974025976
+  },
+  {
+   "mode": "RULES",
+   "angle": 40,
+   "found": 6,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.1781496062992126
+  },
+  {
+   "mode": "RULES",
+   "angle": 50,
+   "found": 7,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.12739087788131437
+  },
+  {
+   "mode": "RULES",
+   "angle": 60,
+   "found": 6,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.11421226588321703
+  },
+  {
+   "mode": "RULES",
+   "angle": 70,
+   "found": 6,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.24502732240437158
+  },
+  {
+   "mode": "RULES",
+   "angle": 80,
+   "found": 5,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.25918367346938775
+  },
+  {
+   "mode": "RULES",
+   "angle": 90,
+   "found": 6,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.13687715542870735
+  },
+  {
+   "mode": "RULES",
+   "angle": 100,
+   "found": 5,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.11232196806214934
+  },
+  {
+   "mode": "RULES",
+   "angle": 110,
+   "found": 5,
+   "defects": 12,
+   "wrong": 6,
+   "overlap": 0.06477257016452372
+  },
+  {
+   "mode": "RULES",
+   "angle": 120,
+   "found": 6,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.3178726035868893
+  },
+  {
+   "mode": "RULES",
+   "angle": 130,
+   "found": 6,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.0927947598253275
+  },
+  {
+   "mode": "RULES",
+   "angle": 140,
+   "found": 7,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.15208016235413496
+  },
+  {
+   "mode": "RULES",
+   "angle": 150,
+   "found": 9,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.48768140398245025
+  },
+  {
+   "mode": "RULES",
+   "angle": 160,
+   "found": 7,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.4255046459468119
+  },
+  {
+   "mode": "RULES",
+   "angle": 170,
+   "found": 9,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.42780200051295203
+  },
+  {
+   "mode": "RULES",
+   "angle": 180,
+   "found": 9,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.33550708342702945
+  },
+  {
+   "mode": "RULES",
+   "angle": 190,
+   "found": 9,
+   "defects": 12,
+   "wrong": 5,
+   "overlap": 0.27765607886089816
+  },
+  {
+   "mode": "RULES",
+   "angle": 200,
+   "found": 8,
+   "defects": 12,
+   "wrong": 4,
+   "overlap": 0.2824642641433461
+  },
+  {
+   "mode": "RULES",
+   "angle": 210,
+   "found": 9,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.408772874058127
+  },
+  {
+   "mode": "RULES",
+   "angle": 220,
+   "found": 9,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.21074923324083542
+  },
+  {
+   "mode": "RULES",
+   "angle": 230,
+   "found": 9,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.18403634003893576
+  },
+  {
+   "mode": "RULES",
+   "angle": 240,
+   "found": 7,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.3039102932719954
+  },
+  {
+   "mode": "RULES",
+   "angle": 250,
+   "found": 7,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.14512899045824007
+  },
+  {
+   "mode": "RULES",
+   "angle": 260,
+   "found": 8,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.3232050967900025
+  },
+  {
+   "mode": "RULES",
+   "angle": 270,
+   "found": 8,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.30068283494231224
+  },
+  {
+   "mode": "RULES",
+   "angle": 280,
+   "found": 6,
+   "defects": 12,
+   "wrong": 6,
+   "overlap": 0.18835412953060013
+  },
+  {
+   "mode": "RULES",
+   "angle": 290,
+   "found": 7,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.26047319296722377
+  },
+  {
+   "mode": "RULES",
+   "angle": 300,
+   "found": 8,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.27566320645905423
+  },
+  {
+   "mode": "RULES",
+   "angle": 310,
+   "found": 5,
+   "defects": 12,
+   "wrong": 0,
+   "overlap": 0.3173043173043173
+  },
+  {
+   "mode": "RULES",
+   "angle": 320,
+   "found": 7,
+   "defects": 12,
+   "wrong": 1,
+   "overlap": 0.2563522012578616
+  },
+  {
+   "mode": "RULES",
+   "angle": 330,
+   "found": 8,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.09358062330623307
+  },
+  {
+   "mode": "RULES",
+   "angle": 340,
+   "found": 8,
+   "defects": 12,
+   "wrong": 2,
+   "overlap": 0.18870402802101577
+  },
+  {
+   "mode": "RULES",
+   "angle": 350,
+   "found": 7,
+   "defects": 12,
+   "wrong": 3,
+   "overlap": 0.24501758499413834
+  }
+ ],
+ "data": "doi:10.5281/zenodo.5426793",
+ "note": "one laminate, so not a test on new parts; the Colab rule number was on cropped pictures"
+}

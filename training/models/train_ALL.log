@@ -1,0 +1,28 @@
+36 scans, (480, 640) pixels, angles 0 to 350, GPU NVIDIA GeForce RTX 4090
+ALL: testing on angles 0 to 80
+   step 0: loss 1.756
+   step 500: loss 0.489
+   step 1000: loss 0.339
+   step 1499: loss 0.253
+ALL: testing on angles 90 to 170
+   step 0: loss 1.633
+   step 500: loss 0.535
+   step 1000: loss 0.389
+   step 1499: loss 0.325
+ALL: testing on angles 180 to 260
+   step 0: loss 1.803
+   step 500: loss 0.617
+   step 1000: loss 0.381
+   step 1499: loss 0.332
+ALL: testing on angles 270 to 350
+   step 0: loss 1.640
+   step 500: loss 0.563
+   step 1000: loss 0.311
+   step 1499: loss 0.288
+4-fold test finished in 10.1 minutes
+ALL: final model on all 36 scans
+   step 0: loss 1.752
+   step 500: loss 0.591
+   step 1000: loss 0.352
+   step 1499: loss 0.392
+Saved F:/Afeefa/ThermoFM/outputs\cfrp_ten_layers.pt (4.4 MB) in 2.4 minutes
