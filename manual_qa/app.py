@@ -29,6 +29,9 @@ def pdf(name):
     if name not in manual.docs:
         abort(404)
     path = HERE.parent / manual.docs[name]["file"]
+    if not path.exists():                          # e.g. the 107 MB airframe handbook is not in the repository
+        return (f"<p style='font:15px system-ui;padding:24px'>The file <b>{path.name}</b> is not in the project folder, "
+                "so this page cannot be shown. See README.md for where to download it.</p>"), 404
     quote, page = request.args.get("quote", "")[:3000], request.args.get("p", 1, int)
     if quote:
         try:

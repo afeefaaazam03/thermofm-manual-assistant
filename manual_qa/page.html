@@ -75,7 +75,9 @@ const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElemen
 let busy=false,url
 function show(doc,p,quote,end){const n=$('pdf').cloneNode();n.src='/manual/'+encodeURIComponent(doc)+'.pdf?p='+p+(quote?'&end='+end+'&quote='+encodeURIComponent(quote):'')+'#page='+p+'&navpanes=0&view=FitH';$('pdf').replaceWith(n);$('vt').textContent=doc+', PDF page '+p}
 function cite(c){const b=el('button','cite',c.doc+(c.section?', section '+c.section:'')+', page '+c.label+(c.page_end!=c.page?' to '+c.label_end:'')+(c.label!=c.page?' (PDF page '+c.page+')':''));b.onclick=()=>{show(c.doc,c.page,c.quote,c.page_end);if(innerWidth<=800)$('pdf').scrollIntoView()};return b}
-fetch('/docs').then(r=>r.json()).then(d=>{for(const n in d)$('docs').append(el('li','',n+': '+d[n]));show(Object.keys(d)[0],1)})
+function offline(msg){const b=el('div','banner');b.append(el('b','','The assistant is not running. '),msg);document.querySelector('main').prepend(b)}
+if(location.protocol=='file:')offline('This page only works through its own server: double-click start.bat in the manual_qa folder (keep its window open), then use http://127.0.0.1:5055')
+else fetch('/docs').then(r=>r.json()).then(d=>{for(const n in d)$('docs').append(el('li','',n+': '+d[n]));show(Object.keys(d)[0],1)}).catch(()=>offline('Start it with start.bat in the manual_qa folder and keep its window open, then reload this page.'))
 // Run one slow request, with a running clock in `box`. Returns the reply, or null after showing the error.
 async function wait(box,label,path,opts){busy=true;document.body.classList.add('busy');$('go').disabled=true;const t=Date.now(),w=el('p','note wait'),tick=()=>w.textContent=label+' '+Math.round((Date.now()-t)/1000)+' s';
  box.replaceChildren(w);tick();const h=setInterval(tick,1000);let a
