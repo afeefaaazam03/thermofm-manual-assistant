@@ -1,5 +1,5 @@
 """True-defect masks for the Mendeley plates, drawn from the published layout (Erazo-Aux et al. 2020, Data in Brief
-32:106313, Fig. 2), placed on each recording with the 4 plate corners. No model output is used.
+32:106313, Fig. 2), placed on each recording by mendeley_corners.py. No model output is used.
 
     python mendeley_masks.py           # reads mendeley_corners.json, writes DATA/mendeley/masks/*.png + overlays
 
@@ -9,15 +9,14 @@ Layout, as drawn in Fig. 2 (front face, seen from the front):
 - Sizes in mm (rows top to bottom); curved and trapezoidal plates give the same sizes as equivalent diameters
   (3.4, 5.6, 7.9, 11.3, 16.9 mm = squares of 3, 5, 7, 10, 15 mm).
 - Centres: Fig. 2 is a sketch (the squares are drawn about 1.6 times too big), so it does not give exact positions.
-  We assume an even 50 mm grid (centres at 50, 100, 150, 200, 250 mm), which is what the sketch shows to within a
-  few mm. This is an assumption and a limit of the scoring.
-- Trapezoidal plate (008): flat 100 mm middle, sides at 30 degrees (Fig. 2c), so seen from the front the sides
-  look cos(30) = 0.87 times as wide. This is applied along the width. The curved plate (007) has no radius in
-  the paper, so it is mapped as if flat.
+  We use an even 50 mm grid (centres at 50, 100, 150, 200, 250 mm). The recordings confirm it: on the six front
+  recordings the inserts sit 76 to 85 px apart, evenly, across and down.
+- All three shapes are drawn as flat: the trapezoid's 30 degree sides do not look narrower in the recordings, and
+  the curved plate's radius is not given (seen_width keeps the trapezoid correction, switched off).
 
-Corners: mendeley_corners.json gives, for each recording, the image points of the plate's four corners in the order
-"layout top-left, top-right, bottom-right, bottom-left" (the layout's corner, wherever it lands in the picture, so a
-back-face or turned recording is handled by the order of the points), plus how they were found.
+Corners: mendeley_corners.json gives, for each recording, the image points of the layout's own corners in the order
+"layout top-left, top-right, bottom-right, bottom-left" (wherever they land in the picture, so a back-face or turned
+recording is handled by the order of the points), plus how they were found and whether the placement is sure.
 """
 import json, os
 import numpy as np, cv2
@@ -32,9 +31,10 @@ GRID = [50, 100, 150, 200, 250]
 PLATE = 300.0
 
 
-def seen_width(x_mm, plate_id):
-    """Position along the width as seen from the front, in 0..1 of the seen plate width."""
-    if plate_id != "008":
+def seen_width(x_mm, plate_id, flat=True):
+    """Position along the width as seen from the front, in 0..1 of the seen plate width. The recordings show an even
+    grid on all three plate shapes (see mendeley_corners.py), so the trapezoid correction is off by default."""
+    if flat or plate_id != "008":
         return x_mm / PLATE
     c = np.cos(np.radians(30))
     def f(x):
@@ -75,7 +75,7 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(SRC, "masks"), exist_ok=True)
     table = {}
     for name, c in corners.items():
-        if name.startswith("_"):
+        if name.startswith("_") or not c["placed"]:
             continue
         d = np.load(os.path.join(SRC, "layers", name + ".npz"))
         shape = d["pc2"].shape

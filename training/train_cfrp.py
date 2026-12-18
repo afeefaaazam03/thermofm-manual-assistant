@@ -45,5 +45,5 @@ final = train(X, Y, list(range(len(X))), mode, seed=0, log=log)
 path = os.path.join(OUT, f"cfrp_{NAME}.pt")
 torch.save({"model": final.cpu().state_dict(), "inputs": len(LAYERS) if mode == "ALL" else 1, "width": 24,
             "threshold": THRESHOLD, "smallest": SMALLEST, "layers": LAYERS, "show": SHOW,
-            "data": "doi:10.5281/zenodo.5426793", "torch": torch.__version__}, path)
+            "data": "doi:10.5281/zenodo.5426793", "torch": str(torch.__version__)}, path)
 log(f"Saved {path} ({os.path.getsize(path) / 1e6:.1f} MB) in {(time.time() - start) / 60:.1f} minutes")

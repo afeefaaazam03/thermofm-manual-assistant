@@ -46,6 +46,12 @@ def sha256(path):
 def read_csv(raw):
     """One frame. Version 2 added a header, so skip any line that is not numbers."""
     text = raw.decode("utf-8", errors="replace")
+    lines = text.strip().splitlines()
+    try:                                          # fast path: 512 lines of comma-separated temperatures in deg C
+        a = np.array(text.replace("\r", "").replace("\n", ",").strip(",").split(","), np.float32)
+        return a.reshape(len(lines), -1)
+    except ValueError:
+        pass
     sep = ";" if text.count(";") > text.count(",") else ","
     rows = []
     for line in text.splitlines():
@@ -105,7 +111,10 @@ def layers(frames, fps):
 if __name__ == "__main__":
     files = json.load(open(os.path.join(HERE, "mendeley_files.json")))
     os.makedirs(OUTDIR, exist_ok=True)
+    only = [a for a in sys.argv[1:] if not a.startswith("--")]   # optional: names to do, e.g. CFRP-006
     for f in files:
+        if only and not any(o in f["filename"] for o in only):
+            continue
         path = os.path.join(SRC, f["filename"])
         name = f["filename"][:-4]
         out_path = os.path.join(OUTDIR, name + ".npz")

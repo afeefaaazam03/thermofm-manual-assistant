@@ -1,0 +1,460 @@
+{
+ "_how": "Place the published insert layout (Erazo-Aux et al. 2020, Fig. 2) on each Mendeley recording and write\nmendeley_corners.json for mendeley_masks.py. No model output and no detector being compared is used.\n\n    python mendeley_corners.py\n\nWhat was tried first, and why it was dropped: placing the layout from the four plate corners. The top edge is\noutside the picture in most recordings, the plate holder at the bottom heats up with the plate, and the trapezoid's\nsloped sides do not look narrower as the drawing predicts. So corner positions could not be measured well enough\n(the clearest recording showed the layout would land up to a full row, 50 mm, off).\n\nWhat is done instead: the 25 inserts sit on an even 5 x 5 grid, 50 mm apart (checked on the six front recordings:\nrows and columns are 76 to 85 px apart, evenly). The whole drawn layout is placed as one rigid grid. Four things\nare fitted per recording: the grid centre (x, y), the spacing (70 to 95 px per 50 mm, same across and down), and\nwhich way the layout is turned (4 ways; a left-right mirror gives the same squares, since the sizes are symmetric,\nso it only swaps the 0.4/0.6 and 0.8/1.0 mm columns, which are therefore reported as pairs). The fit keeps the\nplacement whose 25 squares, each counted equally, cover the most \"something is there\" signal: local contrast of\nthe cooling kurtosis, skewness, PC3 and PC4 layers. Inserts nobody can see are placed by the grid, not by eye.\n\nPlate outline: the grid may only sit where the plate it belongs to (3 grid steps on each side of its centre) covers\nthe hot area seen right after the flash, give or take 20 mm. Without this, the fit can slide one row onto the hot\nplate holder.\n\nPlaced or not: the position counts only if the fitted grid stands at least 4 robust standard deviations above the\nsame grid laid anywhere else in the picture (z >= 4). The turn counts only if it also beats the best other turn at the\nsame place by 10 % of its height above the median of all placements. Recordings whose position fails are not scored;\nrecordings whose turn fails get found / wrong boxes but no IoU (the insert centres do not depend on the turn, the\nsizes do). These limits were set after a first version (plate corners) and a second (no plate outline) put the grid\nvisibly in the wrong place; they were fixed before the z values below were seen.\n",
+ "_margin_rule": 0.1,
+ "CFRP-006_facq-120Hz_s-Back_Img-2000": {
+  "hot_area_rows_cols": [
+   60,
+   511,
+   7,
+   503
+  ],
+  "placed": false,
+  "turn_sure": false,
+  "corners": [
+   [
+    11.0,
+    88.0
+   ],
+   [
+    503.0,
+    88.0
+   ],
+   [
+    503.0,
+    580.0
+   ],
+   [
+    11.0,
+    580.0
+   ]
+  ],
+  "turn": 0,
+  "pitch_px": 82.0,
+  "centre": [
+   257.0,
+   334.0
+  ],
+  "fit": 0.6366,
+  "median": 0.1667,
+  "position_z": 3.45,
+  "turn_margin": 0.433
+ },
+ "CFRP-006_facq-145Hz_s-Front_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   8,
+   502
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    503.0,
+    493.0
+   ],
+   [
+    5.0,
+    493.0
+   ],
+   [
+    5.0,
+    -5.0
+   ],
+   [
+    503.0,
+    -5.0
+   ]
+  ],
+  "turn": 2,
+  "pitch_px": 83.0,
+  "centre": [
+   254.0,
+   244.0
+  ],
+  "fit": 11.4081,
+  "median": 0.1665,
+  "position_z": 31.96,
+  "turn_margin": 0.209
+ },
+ "CFRP-007_facq-120Hz_s-Back_Img-2000": {
+  "hot_area_rows_cols": [
+   43,
+   474,
+   11,
+   490
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    -2.0,
+    2.0
+   ],
+   [
+    508.0,
+    2.0
+   ],
+   [
+    508.0,
+    512.0
+   ],
+   [
+    -2.0,
+    512.0
+   ]
+  ],
+  "turn": 0,
+  "pitch_px": 85.0,
+  "centre": [
+   253.0,
+   257.0
+  ],
+  "fit": 1.4643,
+  "median": 0.3843,
+  "position_z": 7.6,
+  "turn_margin": 0.257
+ },
+ "CFRP-007_facq-145Hz_s-Front_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   60,
+   454
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    22.0,
+    7.0
+   ],
+   [
+    496.0,
+    7.0
+   ],
+   [
+    496.0,
+    481.0
+   ],
+   [
+    22.0,
+    481.0
+   ]
+  ],
+  "turn": 0,
+  "pitch_px": 79.0,
+  "centre": [
+   259.0,
+   244.0
+  ],
+  "fit": 9.4979,
+  "median": 0.699,
+  "position_z": 20.8,
+  "turn_margin": 0.144
+ },
+ "CFRP-008_facq-120Hz_s-Back_Img-2000": {
+  "hot_area_rows_cols": [
+   33,
+   478,
+   5,
+   499
+  ],
+  "placed": false,
+  "turn_sure": false,
+  "corners": [
+   [
+    9.0,
+    24.0
+   ],
+   [
+    471.0,
+    24.0
+   ],
+   [
+    471.0,
+    486.0
+   ],
+   [
+    9.0,
+    486.0
+   ]
+  ],
+  "turn": 0,
+  "pitch_px": 77.0,
+  "centre": [
+   240.0,
+   255.0
+  ],
+  "fit": 2.0389,
+  "median": 1.3896,
+  "position_z": 2.79,
+  "turn_margin": 0.02
+ },
+ "CFRP-008_facq-145Hz_s-Front_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   11,
+   504
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    502.0,
+    495.0
+   ],
+   [
+    22.0,
+    495.0
+   ],
+   [
+    22.0,
+    15.0
+   ],
+   [
+    502.0,
+    15.0
+   ]
+  ],
+  "turn": 2,
+  "pitch_px": 80.0,
+  "centre": [
+   262.0,
+   255.0
+  ],
+  "fit": 10.2897,
+  "median": 0.3294,
+  "position_z": 23.57,
+  "turn_margin": 0.167
+ },
+ "GFRP-006_facq-120Hz_s-Back_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   6,
+   503
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    473.0,
+    485.0
+   ],
+   [
+    -19.0,
+    485.0
+   ],
+   [
+    -19.0,
+    -7.0
+   ],
+   [
+    473.0,
+    -7.0
+   ]
+  ],
+  "turn": 2,
+  "pitch_px": 82.0,
+  "centre": [
+   227.0,
+   239.0
+  ],
+  "fit": 1.5694,
+  "median": 0.7482,
+  "position_z": 5.05,
+  "turn_margin": 0.485
+ },
+ "GFRP-006_facq-145Hz_s-Front_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   11,
+   503
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    503.0,
+    501.0
+   ],
+   [
+    11.0,
+    501.0
+   ],
+   [
+    11.0,
+    9.0
+   ],
+   [
+    503.0,
+    9.0
+   ]
+  ],
+  "turn": 2,
+  "pitch_px": 82.0,
+  "centre": [
+   257.0,
+   255.0
+  ],
+  "fit": 3.7968,
+  "median": 0.0982,
+  "position_z": 14.26,
+  "turn_margin": 0.22
+ },
+ "GFRP-007_facq-120Hz_s-Back_Img-2000": {
+  "hot_area_rows_cols": [
+   11,
+   483,
+   29,
+   462
+  ],
+  "placed": true,
+  "turn_sure": false,
+  "corners": [
+   [
+    474.0,
+    571.0
+   ],
+   [
+    -60.0,
+    571.0
+   ],
+   [
+    -60.0,
+    37.0
+   ],
+   [
+    474.0,
+    37.0
+   ]
+  ],
+  "turn": 2,
+  "pitch_px": 89.0,
+  "centre": [
+   207.0,
+   304.0
+  ],
+  "fit": 1.0023,
+  "median": 0.3539,
+  "position_z": 7.42,
+  "turn_margin": 0.084
+ },
+ "GFRP-007_facq-145Hz_s-Front_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   17,
+   476
+  ],
+  "placed": true,
+  "turn_sure": false,
+  "corners": [
+   [
+    489.0,
+    20.0
+   ],
+   [
+    489.0,
+    488.0
+   ],
+   [
+    21.0,
+    488.0
+   ],
+   [
+    21.0,
+    20.0
+   ]
+  ],
+  "turn": 1,
+  "pitch_px": 78.0,
+  "centre": [
+   255.0,
+   254.0
+  ],
+  "fit": 3.2423,
+  "median": 0.2527,
+  "position_z": 9.4,
+  "turn_margin": 0.022
+ },
+ "GFRP-008_facq-120Hz_s-Back_Img-2000": {
+  "hot_area_rows_cols": [
+   37,
+   503,
+   15,
+   501
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    513.0,
+    3.0
+   ],
+   [
+    513.0,
+    519.0
+   ],
+   [
+    -3.0,
+    519.0
+   ]
+  ],
+  "turn": 0,
+  "pitch_px": 86.0,
+  "centre": [
+   255.0,
+   261.0
+  ],
+  "fit": 0.959,
+  "median": 0.3941,
+  "position_z": 5.46,
+  "turn_margin": 0.183
+ },
+ "GFRP-008_facq-145Hz_s-Front_Img-2000": {
+  "hot_area_rows_cols": [
+   0,
+   511,
+   9,
+   501
+  ],
+  "placed": true,
+  "turn_sure": true,
+  "corners": [
+   [
+    493.0,
+    492.0
+   ],
+   [
+    19.0,
+    492.0
+   ],
+   [
+    19.0,
+    18.0
+   ],
+   [
+    493.0,
+    18.0
+   ]
+  ],
+  "turn": 2,
+  "pitch_px": 79.0,
+  "centre": [
+   256.0,
+   255.0
+  ],
+  "fit": 2.7674,
+  "median": 0.3655,
+  "position_z": 9.81,
+  "turn_margin": 0.117
+ }
+}

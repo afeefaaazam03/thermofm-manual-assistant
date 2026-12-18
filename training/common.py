@@ -155,7 +155,9 @@ def total(rs):
 
 
 def load_model(path):
-    d = torch.load(path, map_location=DEVICE)
+    from torch.torch_version import TorchVersion   # older saves stored torch.__version__ as this str subclass
+    with torch.serialization.safe_globals([TorchVersion]):
+        d = torch.load(path, map_location=DEVICE, weights_only=True)
     net = UNet(d["inputs"], d["width"]).to(DEVICE)
     net.load_state_dict(d["model"])
     return net.eval(), d

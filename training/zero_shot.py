@@ -40,6 +40,11 @@ def found_ids(prob, lab):
 
 nets = {"ONE": load_model(os.path.join(OUT, "cfrp_one_picture.pt"))[0], "ALL": load_model(os.path.join(OUT, "cfrp_ten_layers.pt"))[0]}
 inserts = json.load(open(os.path.join(SRC, "masks", "inserts.json")))
+placement = json.load(open(os.path.join(HERE, "mendeley_corners.json")))
+# depth groups: the layout's left-right mirror cannot be told apart (same sizes), so mirrored columns are paired
+GROUP = {2: "centre column", 1: "inner pair", 3: "inner pair", 0: "outer pair", 4: "outer pair"}
+DEPTHS = {("front", "centre column"): "0.2 mm", ("front", "inner pair"): "0.4-0.6 mm", ("front", "outer pair"): "0.8-1.0 mm",
+          ("back", "centre column"): "1.8 mm", ("back", "inner pair"): "1.4-1.6 mm", ("back", "outer pair"): "1.0-1.2 mm"}
 rows, maps, detail = [], {}, []
 for name in sorted(inserts):
     d = np.load(os.path.join(SRC, "layers", name + ".npz"))
@@ -48,51 +53,61 @@ for name in sorted(inserts):
     X = d["X"].astype("float32")
     m = {"RULES": rules_map(X[PC2])[0], "ONE": run(nets["ONE"], X[[PC2]]), "ALL": run(nets["ALL"], X)}
     kind, face = name[:4], ("back" if "Back" in name else "front")
+    sure = placement[name]["turn_sure"]
     for method, prob in m.items():
         maps[name, method] = prob
-        rows.append({"plate": name, "kind": kind, "face": face, "method": method} | score(prob, truth))
+        sc = score(prob, truth)
+        rows.append({"plate": name, "kind": kind, "face": face, "method": method, "turn_sure": sure,
+                     "marks": int(sc["found"] + sc["wrong"])} | sc)
         got = found_ids(prob, lab)
         for i, ins in enumerate(inserts[name]):
             detail.append({"plate": name, "kind": kind, "face": face, "method": method, "size_mm": ins["size_mm"],
-                           "depth_mm": ins["depth_mm"], "found": (i + 1) in got, "in_picture": ins["area_px"] > 0})
+                           "depth": DEPTHS[face, GROUP[ins["col"]]], "found": (i + 1) in got, "in_picture": ins["area_px"] > 0})
     print(name, {r["method"]: (r["found"], r["defects"], r["wrong"], round(r["overlap"], 3)) for r in rows[-3:]}, flush=True)
 
 NAMES = {"RULES": "Spot finder (rules)", "ONE": "U-Net, one picture", "ALL": "U-Net, ten layers"}
+def tot(rs):
+    """Found and wrong over all rows; IoU only over recordings where the layout's turn (so the insert sizes) is sure."""
+    t = {k: sum(r[k] for r in rs) for k in ("found", "defects", "wrong", "marks")}
+    ious = [r["overlap"] for r in rs if r["turn_sure"]]
+    return t | {"overlap": round(float(np.mean(ious)), 3) if ious else None, "recordings": len(rs), "iou_recordings": len(ious)}
+
+
 summary = {}
 for kind in ("CFRP", "GFRP"):
-    for face in ("front", "back", "both"):
+    for face in ("front", "back"):
         for method in NAMES:
-            rs = [r for r in rows if r["kind"] == kind and r["method"] == method and (face == "both" or r["face"] == face)]
-            summary[f"{kind} {face} {method}"] = total(rs)
-by_depth = {}
+            rs = [r for r in rows if r["kind"] == kind and r["method"] == method and r["face"] == face]
+            if rs:
+                summary[f"{kind} {face} {method}"] = tot(rs)
+by_depth, by_size = {}, {}
 for kind in ("CFRP", "GFRP"):
     for method in NAMES:
-        for dep in sorted({x["depth_mm"] for x in detail}):
-            xs = [x for x in detail if x["kind"] == kind and x["method"] == method and x["depth_mm"] == dep]
+        for dep in ("0.2 mm", "0.4-0.6 mm", "0.8-1.0 mm"):
+            xs = [x for x in detail if x["kind"] == kind and x["method"] == method and x["depth"] == dep]
             by_depth[f"{kind} {method} {dep}"] = [sum(x["found"] for x in xs), len(xs)]
-by_size = {}
-for kind in ("CFRP", "GFRP"):
-    for method in NAMES:
         for s in (3, 5, 7, 10, 15):
-            xs = [x for x in detail if x["kind"] == kind and x["method"] == method and x["size_mm"] == s]
+            xs = [x for x in detail if x["kind"] == kind and x["method"] == method and x["size_mm"] == s and x["face"] == "front"]
             by_size[f"{kind} {method} {s}"] = [sum(x["found"] for x in xs), len(xs)]
 os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
 json.dump({"summary": summary, "by_depth": by_depth, "by_size": by_size, "rows": rows, "inserts": detail,
            "data": "doi:10.17632/v4knrwgj9y.2 (CC BY 4.0), models trained only on doi:10.5281/zenodo.5426793"},
           open(os.path.join(HERE, "results", "zero_shot_results.json"), "w"), indent=1)
 
-lines = ["| Method | Plates | Found | Wrong boxes | IoU (mean) |", "|---|---|---|---|---|"]
-for kind in ("CFRP", "GFRP"):
-    for face in ("front", "back", "both"):
+lines = ["| Method | Plates | Recordings | Found | Wrong boxes | IoU (mean) |", "|---|---|---|---|---|---|"]
+for face in ("front", "back"):
+    for kind in ("CFRP", "GFRP"):
         for method, label in NAMES.items():
-            t = summary[f"{kind} {face} {method}"]
-            lines.append(f"| {label} | {kind}, {face} | {t['found']} of {t['defects']} | {t['wrong']} | {t['overlap']} |")
+            t = summary.get(f"{kind} {face} {method}")
+            if t:
+                iou = "n/a" if t["overlap"] is None else f"{t['overlap']} ({t['iou_recordings']} rec.)"
+                lines.append(f"| {label} | {kind}, {face} | {t['recordings']} | {t['found']} of {t['defects']} | {t['wrong']} | {iou} |")
 open(os.path.join(HERE, "results", "zero_shot_table.md"), "w").write("\n".join(lines) + "\n")
 print("\n".join(lines))
 print("by depth:", json.dumps(by_depth))
 
 pick = [n for n in ("CFRP-006_facq-145Hz_s-Front_Img-2000", "CFRP-008_facq-145Hz_s-Front_Img-2000",
-                    "GFRP-006_facq-145Hz_s-Front_Img-2000", "GFRP-007_facq-145Hz_s-Front_Img-2000") if n in inserts]
+                    "GFRP-006_facq-145Hz_s-Front_Img-2000", "GFRP-008_facq-145Hz_s-Front_Img-2000") if n in inserts]
 fig, ax = plt.subplots(len(pick), 5, figsize=(19, 3.9 * len(pick)), squeeze=False)
 for r, name in enumerate(pick):
     d = np.load(os.path.join(SRC, "layers", name + ".npz"))

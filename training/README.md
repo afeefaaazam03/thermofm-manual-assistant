@@ -10,8 +10,12 @@ Data and outputs live outside the repo (`THERMOFM_DATA`, default `F:/Afeefa/Ther
 | `summarize_cfrp.py` | Table against Colab, rule finder on the same scans, `results/cfrp_*` |
 | `rules.py` | Runs `heat_spots()` from `manual_qa/vision.py` and turns its boxes into a map for `score()` |
 | `mendeley_prep.py` | Mendeley v4knrwgj9y raw frames to the same kind of processed layers |
-| `mendeley_masks.py` | True-defect masks from the published insert layout and the plate corners |
+| `mendeley_corners.py` | Places the published insert layout on each recording (rigid grid fit, with checks) |
+| `mendeley_masks.py` | True-defect masks from that placement |
 | `zero_shot.py` | Zero-shot score on the Mendeley plates: rules, one picture, ten layers |
+
+**Zero-shot result on new plates: see [zero_shot_results.md](zero_shot_results.md).** In short: the one-picture model
+finds more inserts than the rules on new CFRP plates but makes 3 times as many wrong boxes; the ten-layer model finds nothing.
 
 ## Results on Zenodo 5426793 (RTX 4090, 4.2 min one picture, about 6 min ten layers)
 

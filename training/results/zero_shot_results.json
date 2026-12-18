@@ -1,0 +1,8173 @@
+{
+ "summary": {
+  "CFRP front RULES": {
+   "found": 23,
+   "defects": 75,
+   "wrong": 18,
+   "marks": 41,
+   "overlap": 0.272,
+   "recordings": 3,
+   "iou_recordings": 3
+  },
+  "CFRP front ONE": {
+   "found": 52,
+   "defects": 75,
+   "wrong": 61,
+   "marks": 113,
+   "overlap": 0.369,
+   "recordings": 3,
+   "iou_recordings": 3
+  },
+  "CFRP front ALL": {
+   "found": 0,
+   "defects": 75,
+   "wrong": 0,
+   "marks": 0,
+   "overlap": 0.0,
+   "recordings": 3,
+   "iou_recordings": 3
+  },
+  "CFRP back RULES": {
+   "found": 1,
+   "defects": 25,
+   "wrong": 8,
+   "marks": 9,
+   "overlap": 0.012,
+   "recordings": 1,
+   "iou_recordings": 1
+  },
+  "CFRP back ONE": {
+   "found": 2,
+   "defects": 25,
+   "wrong": 33,
+   "marks": 35,
+   "overlap": 0.021,
+   "recordings": 1,
+   "iou_recordings": 1
+  },
+  "CFRP back ALL": {
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "marks": 0,
+   "overlap": 0.0,
+   "recordings": 1,
+   "iou_recordings": 1
+  },
+  "GFRP front RULES": {
+   "found": 16,
+   "defects": 75,
+   "wrong": 8,
+   "marks": 24,
+   "overlap": 0.168,
+   "recordings": 3,
+   "iou_recordings": 2
+  },
+  "GFRP front ONE": {
+   "found": 19,
+   "defects": 75,
+   "wrong": 65,
+   "marks": 84,
+   "overlap": 0.148,
+   "recordings": 3,
+   "iou_recordings": 2
+  },
+  "GFRP front ALL": {
+   "found": 0,
+   "defects": 75,
+   "wrong": 0,
+   "marks": 0,
+   "overlap": 0.0,
+   "recordings": 3,
+   "iou_recordings": 2
+  },
+  "GFRP back RULES": {
+   "found": 3,
+   "defects": 75,
+   "wrong": 18,
+   "marks": 21,
+   "overlap": 0.01,
+   "recordings": 3,
+   "iou_recordings": 2
+  },
+  "GFRP back ONE": {
+   "found": 5,
+   "defects": 75,
+   "wrong": 60,
+   "marks": 65,
+   "overlap": 0.02,
+   "recordings": 3,
+   "iou_recordings": 2
+  },
+  "GFRP back ALL": {
+   "found": 0,
+   "defects": 75,
+   "wrong": 0,
+   "marks": 0,
+   "overlap": 0.0,
+   "recordings": 3,
+   "iou_recordings": 2
+  }
+ },
+ "by_depth": {
+  "CFRP RULES 0.2 mm": [
+   15,
+   15
+  ],
+  "CFRP RULES 0.4-0.6 mm": [
+   7,
+   30
+  ],
+  "CFRP RULES 0.8-1.0 mm": [
+   1,
+   30
+  ],
+  "CFRP ONE 0.2 mm": [
+   15,
+   15
+  ],
+  "CFRP ONE 0.4-0.6 mm": [
+   19,
+   30
+  ],
+  "CFRP ONE 0.8-1.0 mm": [
+   18,
+   30
+  ],
+  "CFRP ALL 0.2 mm": [
+   0,
+   15
+  ],
+  "CFRP ALL 0.4-0.6 mm": [
+   0,
+   30
+  ],
+  "CFRP ALL 0.8-1.0 mm": [
+   0,
+   30
+  ],
+  "GFRP RULES 0.2 mm": [
+   11,
+   15
+  ],
+  "GFRP RULES 0.4-0.6 mm": [
+   3,
+   30
+  ],
+  "GFRP RULES 0.8-1.0 mm": [
+   2,
+   30
+  ],
+  "GFRP ONE 0.2 mm": [
+   11,
+   15
+  ],
+  "GFRP ONE 0.4-0.6 mm": [
+   6,
+   30
+  ],
+  "GFRP ONE 0.8-1.0 mm": [
+   2,
+   30
+  ],
+  "GFRP ALL 0.2 mm": [
+   0,
+   15
+  ],
+  "GFRP ALL 0.4-0.6 mm": [
+   0,
+   30
+  ],
+  "GFRP ALL 0.8-1.0 mm": [
+   0,
+   30
+  ]
+ },
+ "by_size": {
+  "CFRP RULES 3": [
+   3,
+   15
+  ],
+  "CFRP RULES 5": [
+   4,
+   15
+  ],
+  "CFRP RULES 7": [
+   3,
+   15
+  ],
+  "CFRP RULES 10": [
+   7,
+   15
+  ],
+  "CFRP RULES 15": [
+   6,
+   15
+  ],
+  "CFRP ONE 3": [
+   5,
+   15
+  ],
+  "CFRP ONE 5": [
+   10,
+   15
+  ],
+  "CFRP ONE 7": [
+   11,
+   15
+  ],
+  "CFRP ONE 10": [
+   13,
+   15
+  ],
+  "CFRP ONE 15": [
+   13,
+   15
+  ],
+  "CFRP ALL 3": [
+   0,
+   15
+  ],
+  "CFRP ALL 5": [
+   0,
+   15
+  ],
+  "CFRP ALL 7": [
+   0,
+   15
+  ],
+  "CFRP ALL 10": [
+   0,
+   15
+  ],
+  "CFRP ALL 15": [
+   0,
+   15
+  ],
+  "GFRP RULES 3": [
+   2,
+   15
+  ],
+  "GFRP RULES 5": [
+   2,
+   15
+  ],
+  "GFRP RULES 7": [
+   7,
+   15
+  ],
+  "GFRP RULES 10": [
+   3,
+   15
+  ],
+  "GFRP RULES 15": [
+   2,
+   15
+  ],
+  "GFRP ONE 3": [
+   2,
+   15
+  ],
+  "GFRP ONE 5": [
+   5,
+   15
+  ],
+  "GFRP ONE 7": [
+   8,
+   15
+  ],
+  "GFRP ONE 10": [
+   2,
+   15
+  ],
+  "GFRP ONE 15": [
+   2,
+   15
+  ],
+  "GFRP ALL 3": [
+   0,
+   15
+  ],
+  "GFRP ALL 5": [
+   0,
+   15
+  ],
+  "GFRP ALL 7": [
+   0,
+   15
+  ],
+  "GFRP ALL 10": [
+   0,
+   15
+  ],
+  "GFRP ALL 15": [
+   0,
+   15
+  ]
+ },
+ "rows": [
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 8,
+   "found": 6,
+   "defects": 25,
+   "wrong": 2,
+   "overlap": 0.1858974358974359
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 34,
+   "found": 18,
+   "defects": 25,
+   "wrong": 16,
+   "overlap": 0.440836208646235
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 9,
+   "found": 1,
+   "defects": 25,
+   "wrong": 8,
+   "overlap": 0.012363023321157629
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 35,
+   "found": 2,
+   "defects": 25,
+   "wrong": 33,
+   "overlap": 0.02072795794902311
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 20,
+   "found": 10,
+   "defects": 25,
+   "wrong": 10,
+   "overlap": 0.35389840101881986
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 44,
+   "found": 21,
+   "defects": 25,
+   "wrong": 23,
+   "overlap": 0.3799559471365639
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 13,
+   "found": 7,
+   "defects": 25,
+   "wrong": 6,
+   "overlap": 0.27516281823564237
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 35,
+   "found": 13,
+   "defects": 25,
+   "wrong": 22,
+   "overlap": 0.285099846390169
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 4,
+   "found": 0,
+   "defects": 25,
+   "wrong": 4,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 7,
+   "found": 0,
+   "defects": 25,
+   "wrong": 7,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 7,
+   "found": 5,
+   "defects": 25,
+   "wrong": 2,
+   "overlap": 0.16974921630094045
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 28,
+   "found": 7,
+   "defects": 25,
+   "wrong": 21,
+   "overlap": 0.162270087124879
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "turn_sure": false,
+   "marks": 8,
+   "found": 1,
+   "defects": 25,
+   "wrong": 7,
+   "overlap": 0.021443514644351465
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "turn_sure": false,
+   "marks": 20,
+   "found": 0,
+   "defects": 25,
+   "wrong": 20,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "turn_sure": false,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "turn_sure": false,
+   "marks": 8,
+   "found": 5,
+   "defects": 25,
+   "wrong": 3,
+   "overlap": 0.08677298311444653
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "turn_sure": false,
+   "marks": 31,
+   "found": 7,
+   "defects": 25,
+   "wrong": 24,
+   "overlap": 0.07810974419058778
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "turn_sure": false,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 9,
+   "found": 2,
+   "defects": 25,
+   "wrong": 7,
+   "overlap": 0.020340706839562676
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 38,
+   "found": 5,
+   "defects": 25,
+   "wrong": 33,
+   "overlap": 0.03928928928928929
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "turn_sure": true,
+   "marks": 9,
+   "found": 6,
+   "defects": 25,
+   "wrong": 3,
+   "overlap": 0.1656709187792669
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "turn_sure": true,
+   "marks": 25,
+   "found": 5,
+   "defects": 25,
+   "wrong": 20,
+   "overlap": 0.13393590797041907
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "turn_sure": true,
+   "marks": 0,
+   "found": 0,
+   "defects": 25,
+   "wrong": 0,
+   "overlap": 0.0
+  }
+ ],
+ "inserts": [
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "CFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "CFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "CFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-006_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-007_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.8 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "1.4-1.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-120Hz_s-Back_Img-2000",
+   "kind": "GFRP",
+   "face": "back",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "1.0-1.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "RULES",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": true,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ONE",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 7,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 5,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 10,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.2 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 3,
+   "depth": "0.4-0.6 mm",
+   "found": false,
+   "in_picture": true
+  },
+  {
+   "plate": "GFRP-008_facq-145Hz_s-Front_Img-2000",
+   "kind": "GFRP",
+   "face": "front",
+   "method": "ALL",
+   "size_mm": 15,
+   "depth": "0.8-1.0 mm",
+   "found": false,
+   "in_picture": true
+  }
+ ],
+ "data": "doi:10.17632/v4knrwgj9y.2 (CC BY 4.0), models trained only on doi:10.5281/zenodo.5426793"
+}
